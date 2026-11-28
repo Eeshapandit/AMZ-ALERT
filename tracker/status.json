@@ -6,7 +6,7 @@
  "ok": {
   "amazon:amazon": {
    "matching": 79,
-   "open": 189
+   "open": 188
   },
   "ashby:abridge": {
    "matching": 0,
@@ -30,7 +30,7 @@
   },
   "ashby:benchling": {
    "matching": 1,
-   "open": 63
+   "open": 61
   },
   "ashby:cognition": {
    "matching": 4,
@@ -162,7 +162,7 @@
   },
   "ashby:rothys": {
    "matching": 0,
-   "open": 68
+   "open": 69
   },
   "ashby:sierra": {
    "matching": 0,
@@ -218,7 +218,7 @@
   },
   "greenhouse:aloyoga": {
    "matching": 8,
-   "open": 727
+   "open": 724
   },
   "greenhouse:andurilindustries": {
    "matching": 11,
@@ -282,7 +282,7 @@
   },
   "greenhouse:databricks": {
    "matching": 26,
-   "open": 888
+   "open": 889
   },
   "greenhouse:datadog": {
    "matching": 2,
@@ -314,7 +314,7 @@
   },
   "greenhouse:elastic": {
    "matching": 0,
-   "open": 371
+   "open": 376
   },
   "greenhouse:everlane": {
    "matching": 1,
@@ -370,7 +370,7 @@
   },
   "greenhouse:hellofresh": {
    "matching": 0,
-   "open": 354
+   "open": 355
   },
   "greenhouse:imc": {
    "matching": 0,
@@ -474,7 +474,7 @@
   },
   "greenhouse:pinterest": {
    "matching": 2,
-   "open": 165
+   "open": 164
   },
   "greenhouse:point72": {
    "matching": 4,
@@ -506,7 +506,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 297
+   "open": 299
   },
   "greenhouse:scaleai": {
    "matching": 5,
