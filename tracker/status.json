@@ -38,7 +38,7 @@
   },
   "ashby:cohere": {
    "matching": 2,
-   "open": 121
+   "open": 122
   },
   "ashby:confluent": {
    "matching": 0,
@@ -62,7 +62,7 @@
   },
   "ashby:elevenlabs": {
    "matching": 1,
-   "open": 109
+   "open": 108
   },
   "ashby:harvey": {
    "matching": 6,
@@ -114,7 +114,7 @@
   },
   "ashby:openai": {
    "matching": 26,
-   "open": 876
+   "open": 877
   },
   "ashby:perplexity": {
    "matching": 0,
@@ -250,7 +250,7 @@
   },
   "greenhouse:block": {
    "matching": 2,
-   "open": 183
+   "open": 184
   },
   "greenhouse:bombas": {
    "matching": 0,
@@ -490,7 +490,7 @@
   },
   "greenhouse:reformation": {
    "matching": 0,
-   "open": 142
+   "open": 140
   },
   "greenhouse:robinhood": {
    "matching": 0,
@@ -506,7 +506,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 317
+   "open": 310
   },
   "greenhouse:scaleai": {
    "matching": 5,
@@ -574,7 +574,7 @@
   },
   "greenhouse:waymo": {
    "matching": 1,
-   "open": 352
+   "open": 353
   },
   "greenhouse:weee": {
    "matching": 1,
