@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-28T12:21:51+00:00",
+ "updated": "2026-11-29T01:35:25+00:00",
  "jobs": [
+  {
+   "id": "10616114",
+   "title": "Front Line Manager, 1st shift, Amazon Leo",
+   "location": "Kirkland, Washington, USA",
+   "team": "alexa-and-amazon-devices",
+   "posted_date": "November 28, 2026",
+   "years": 2,
+   "link": "https://www.amazon.jobs/en/jobs/10616114/front-line-manager-1st-shift-amazon-leo",
+   "query": "data",
+   "first_seen": "2026-11-29T01:35:25+00:00",
+   "seeded": false
+  },
   {
    "id": "10615067",
    "title": "Program Manager, Content Designer, Learning Innovation, Amazon Customer Service",
@@ -11986,18 +11998,6 @@
    "years": 3,
    "link": "https://www.amazon.jobs/en/jobs/10598851/data-engineer-sptc",
    "query": "data engineer",
-   "first_seen": "2026-11-06T17:43:37+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10376511",
-   "title": "Business Analyst II, SPT Analytics",
-   "location": "Seattle, Washington, USA",
-   "team": "customer-trust-and-partner-support",
-   "posted_date": "March 25, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10376511/business-analyst-ii-spt-analytics",
-   "query": "data analyst",
    "first_seen": "2026-11-06T17:43:37+00:00",
    "seeded": false
   }
