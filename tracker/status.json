@@ -178,7 +178,7 @@
   },
   "ashby:tennr": {
    "matching": 5,
-   "open": 24
+   "open": 23
   },
   "ashby:vanta": {
    "matching": 0,
@@ -278,7 +278,7 @@
   },
   "greenhouse:coinbase": {
    "matching": 5,
-   "open": 256
+   "open": 257
   },
   "greenhouse:databricks": {
    "matching": 26,
@@ -506,7 +506,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 299
+   "open": 298
   },
   "greenhouse:scaleai": {
    "matching": 5,
@@ -574,7 +574,7 @@
   },
   "greenhouse:waymo": {
    "matching": 1,
-   "open": 354
+   "open": 353
   },
   "greenhouse:weee": {
    "matching": 1,
