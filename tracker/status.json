@@ -162,7 +162,7 @@
   },
   "ashby:rothys": {
    "matching": 0,
-   "open": 69
+   "open": 68
   },
   "ashby:sierra": {
    "matching": 0,
@@ -258,7 +258,7 @@
   },
   "greenhouse:brex": {
    "matching": 1,
-   "open": 266
+   "open": 262
   },
   "greenhouse:carta": {
    "matching": 0,
@@ -506,7 +506,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 298
+   "open": 317
   },
   "greenhouse:scaleai": {
    "matching": 5,
@@ -546,7 +546,7 @@
   },
   "greenhouse:toast": {
    "matching": 0,
-   "open": 298
+   "open": 296
   },
   "greenhouse:togetherai": {
    "matching": 3,
@@ -574,7 +574,7 @@
   },
   "greenhouse:waymo": {
    "matching": 1,
-   "open": 353
+   "open": 352
   },
   "greenhouse:weee": {
    "matching": 1,
