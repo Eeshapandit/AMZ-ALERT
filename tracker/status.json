@@ -2,6 +2,7 @@
  "errors": {
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
+  "lever:lyrahealth": "TimeoutError: The read operation timed out",
   "lever:mistral": "HTTPError: HTTP Error 404: Not Found"
  },
  "ok": {
@@ -613,10 +614,6 @@
    "matching": 0,
    "open": 34
   },
-  "lever:lyrahealth": {
-   "matching": 1,
-   "open": 417
-  },
   "lever:matchgroup": {
    "matching": 1,
    "open": 73
@@ -655,9 +652,9 @@
   }
  },
  "summary": {
-  "candidates": 337,
+  "candidates": 336,
   "kept": 177,
-  "sources_failed": 3,
-  "sources_ok": 162
+  "sources_failed": 4,
+  "sources_ok": 161
  }
 }
