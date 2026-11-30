@@ -1,6 +1,66 @@
 {
- "updated": "2026-11-29T18:12:22+00:00",
+ "updated": "2026-11-30T08:56:35+00:00",
  "jobs": [
+  {
+   "id": "10616189",
+   "title": "Software Development Engineer II, Frontier AI - Data Tranformation",
+   "location": "Bellevue, Washington, USA",
+   "team": "amazon-artificial-general-intelligence",
+   "posted_date": "November 30, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10616189/software-development-engineer-ii-frontier-ai-data-tranformation",
+   "query": "data",
+   "first_seen": "2026-11-30T08:56:35+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10598770",
+   "title": "Data Scientist, Phased Array Antenna System Validation",
+   "location": "Redmond, Washington, USA",
+   "team": "alexa-and-amazon-devices",
+   "posted_date": "November  6, 2026",
+   "years": 2,
+   "link": "https://www.amazon.jobs/en/jobs/10598770/data-scientist-phased-array-antenna-system-validation",
+   "query": "data scientist",
+   "first_seen": "2026-11-30T08:56:35+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10599102",
+   "title": "Senior Financial Analyst, eReader",
+   "location": "Seattle, Washington, USA",
+   "team": "finance",
+   "posted_date": "November  6, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10599102/senior-financial-analyst-ereader",
+   "query": "business intelligence",
+   "first_seen": "2026-11-30T08:56:35+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10610531",
+   "title": "Software Development Engineer, AWS Identity",
+   "location": "Seattle, Washington, USA",
+   "team": "aws",
+   "posted_date": "November 30, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity",
+   "query": "machine learning",
+   "first_seen": "2026-11-30T08:56:35+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10599329",
+   "title": "AI Security Engineer, US ADC Security",
+   "location": "Herndon, Virginia, USA",
+   "team": "amazon-security",
+   "posted_date": "November  7, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10599329/ai-security-engineer-us-adc-security",
+   "query": "AI engineer",
+   "first_seen": "2026-11-30T08:56:35+00:00",
+   "seeded": false
+  },
   {
    "id": "10616098",
    "title": "Engineering Operation Technician - Night Shift",
@@ -11939,66 +11999,6 @@
    "link": "https://www.amazon.jobs/en/jobs/10599742/product-marketing-manager-prime-video-us-streaming",
    "query": "data",
    "first_seen": "2026-11-09T16:42:18+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10594741",
-   "title": "Instock Manager III - AMZ21079.9",
-   "location": "Seattle, Washington, USA",
-   "team": "no-business-category",
-   "posted_date": "November  2, 2026",
-   "years": null,
-   "link": "https://www.amazon.jobs/en/jobs/10594741/instock-manager-iii-amz21079-9",
-   "query": "analytics",
-   "first_seen": "2026-11-09T16:42:18+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10599483",
-   "title": "Staff Pharmacist , Amazon Pharmacy",
-   "location": "Plainfield, Indiana, USA",
-   "team": "healthcare",
-   "posted_date": "November  9, 2026",
-   "years": null,
-   "link": "https://www.amazon.jobs/en/jobs/10599483/staff-pharmacist-amazon-pharmacy",
-   "query": "data",
-   "first_seen": "2026-11-09T06:19:22+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10599482",
-   "title": "Overnight Staff Pharmacist , Amazon Pharmacy",
-   "location": "Chicago, Illinois, USA",
-   "team": "healthcare",
-   "posted_date": "November  9, 2026",
-   "years": null,
-   "link": "https://www.amazon.jobs/en/jobs/10599482/overnight-staff-pharmacist-amazon-pharmacy",
-   "query": "data",
-   "first_seen": "2026-11-09T06:19:22+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10599449",
-   "title": "Program Manager, Travel Tech, Travel Technology",
-   "location": "Seattle, Washington, USA",
-   "team": "finance",
-   "posted_date": "November  8, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10599449/program-manager-travel-tech-travel-technology",
-   "query": "data",
-   "first_seen": "2026-11-08T20:37:25+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10599448",
-   "title": "Program Manager, Travel Tech, Travel Technology",
-   "location": "Seattle, Washington, USA",
-   "team": "finance",
-   "posted_date": "November  8, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10599448/program-manager-travel-tech-travel-technology",
-   "query": "data",
-   "first_seen": "2026-11-08T20:37:25+00:00",
    "seeded": false
   }
  ]
