@@ -2213,34 +2213,6 @@
 "sector": ""
 },
 {
-"id": "lv:palantir:33243fb5-6907-40c7-930c-968b25d825d0",
-"company": "palantir",
-"title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-"role": "FDE",
-"location": "Palo Alto, CA",
-"mode": "Hybrid",
-"years": null,
-"link": "https://jobs.lever.co/palantir/33243fb5-6907-40c7-930c-968b25d825d0",
-"posted": "2025-10-29T20:26:17+00:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
-"id": "lv:palantir:91117724-9389-48dc-912f-98e48d4d45d8",
-"company": "palantir",
-"title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-"role": "FDE",
-"location": "New York, NY",
-"mode": "Hybrid",
-"years": null,
-"link": "https://jobs.lever.co/palantir/91117724-9389-48dc-912f-98e48d4d45d8",
-"posted": "2025-10-29T18:27:22+00:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
 "id": "ab:modal:cbbbee50-3d3b-4873-8ae8-ff4b885b8e54",
 "company": "modal",
 "title": "Forward Deployed Engineer - Systems",
@@ -2507,5 +2479,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-11-28T09:22:04+00:00"
+"updated": "2026-11-30T02:30:02+00:00"
 }

@@ -26,7 +26,7 @@
   },
   "ashby:baseten": {
    "matching": 4,
-   "open": 112
+   "open": 111
   },
   "ashby:benchling": {
    "matching": 1,
@@ -62,7 +62,7 @@
   },
   "ashby:elevenlabs": {
    "matching": 1,
-   "open": 108
+   "open": 107
   },
   "ashby:harvey": {
    "matching": 6,
@@ -162,7 +162,7 @@
   },
   "ashby:rothys": {
    "matching": 0,
-   "open": 68
+   "open": 67
   },
   "ashby:sierra": {
    "matching": 0,
@@ -210,7 +210,7 @@
   },
   "greenhouse:airbnb": {
    "matching": 0,
-   "open": 200
+   "open": 199
   },
   "greenhouse:airtable": {
    "matching": 0,
@@ -218,7 +218,7 @@
   },
   "greenhouse:aloyoga": {
    "matching": 8,
-   "open": 724
+   "open": 722
   },
   "greenhouse:andurilindustries": {
    "matching": 11,
@@ -270,7 +270,7 @@
   },
   "greenhouse:cloudflare": {
    "matching": 2,
-   "open": 532
+   "open": 534
   },
   "greenhouse:cockroachlabs": {
    "matching": 0,
@@ -282,7 +282,7 @@
   },
   "greenhouse:databricks": {
    "matching": 26,
-   "open": 889
+   "open": 887
   },
   "greenhouse:datadog": {
    "matching": 2,
@@ -314,7 +314,7 @@
   },
   "greenhouse:elastic": {
    "matching": 0,
-   "open": 376
+   "open": 374
   },
   "greenhouse:everlane": {
    "matching": 1,
@@ -358,7 +358,7 @@
   },
   "greenhouse:gusto": {
    "matching": 1,
-   "open": 85
+   "open": 86
   },
   "greenhouse:gymshark": {
    "matching": 0,
@@ -438,7 +438,7 @@
   },
   "greenhouse:newrelic": {
    "matching": 0,
-   "open": 42
+   "open": 41
   },
   "greenhouse:nextdoor": {
    "matching": 0,
@@ -450,7 +450,7 @@
   },
   "greenhouse:okta": {
    "matching": 1,
-   "open": 360
+   "open": 359
   },
   "greenhouse:optiver": {
    "matching": 0,
@@ -506,7 +506,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 310
+   "open": 312
   },
   "greenhouse:scaleai": {
    "matching": 5,
@@ -534,7 +534,7 @@
   },
   "greenhouse:stripe": {
    "matching": 6,
-   "open": 771
+   "open": 770
   },
   "greenhouse:sweetgreen": {
    "matching": 0,
@@ -574,7 +574,7 @@
   },
   "greenhouse:waymo": {
    "matching": 1,
-   "open": 353
+   "open": 351
   },
   "greenhouse:weee": {
    "matching": 1,
@@ -633,8 +633,8 @@
    "open": 15
   },
   "lever:palantir": {
-   "matching": 21,
-   "open": 305
+   "matching": 19,
+   "open": 301
   },
   "lever:rover": {
    "matching": 0,
@@ -658,8 +658,8 @@
   }
  },
  "summary": {
-  "candidates": 336,
-  "kept": 179,
+  "candidates": 334,
+  "kept": 177,
   "sources_failed": 2,
   "sources_ok": 163
  }
