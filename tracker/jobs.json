@@ -1,6 +1,90 @@
 {
 "jobs": [
 {
+"id": "amz:10617213",
+"company": "Amazon",
+"title": "Business Analyst II (AMZ1526815)",
+"role": "Analyst",
+"location": "Bellevue, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 1,
+"link": "https://www.amazon.jobs/en/jobs/10617213/business-analyst-ii-amz1526815",
+"posted": "November 30, 2026",
+"first_seen": "2026-12-01T02:23:51+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10617282",
+"company": "Amazon",
+"title": "System Development Engineer, Data Center Availability Team",
+"role": "Data / AI",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": null,
+"link": "https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team",
+"posted": "November 30, 2026",
+"first_seen": "2026-12-01T02:23:51+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10617133",
+"company": "Amazon",
+"title": "Software Development Engineer II, Intelligence Data Services, Amazon Leo ",
+"role": "Data / AI",
+"location": "Bellevue, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10617133/software-development-engineer-ii-intelligence-data-services-amazon-leo",
+"posted": "November 30, 2026",
+"first_seen": "2026-12-01T02:23:51+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10609725",
+"company": "Amazon",
+"title": "Data Engineer, Prime Video Partner Experience",
+"role": "Data Engineer",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10609725/data-engineer-prime-video-partner-experience",
+"posted": "November 30, 2026",
+"first_seen": "2026-12-01T02:23:51+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10617068",
+"company": "Amazon",
+"title": "Data Engineer II, WW Amazon Stores Finance",
+"role": "Data Engineer",
+"location": "Bellevue, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10617068/data-engineer-ii-ww-amazon-stores-finance",
+"posted": "November 30, 2026",
+"first_seen": "2026-12-01T02:23:51+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10607219",
+"company": "Amazon",
+"title": "Data Engineer, Amazon Customer Service",
+"role": "Data Engineer",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 1,
+"link": "https://www.amazon.jobs/en/jobs/10607219/data-engineer-amazon-customer-service",
+"posted": "November 17, 2026",
+"first_seen": "2026-12-01T02:23:51+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
 "id": "amz:10616076",
 "company": "Amazon",
 "title": "Data Engineer I, SPIV Data Engineering",
@@ -869,20 +953,6 @@
 "sector": "retail"
 },
 {
-"id": "amz:10597768",
-"company": "Amazon",
-"title": "Data Engineer II, Eva Trust Dev Team",
-"role": "Data Engineer",
-"location": "Bellevue, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10597768/data-engineer-ii-eva-trust-dev-team",
-"posted": "November  5, 2026",
-"first_seen": "2026-11-05T18:12:39+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "ab:openai:8e7ba2dd-d632-4a8b-b95b-e2592f77a679",
 "company": "openai",
 "title": "Forward Deployed Engineering Manager, Financial Services",
@@ -1065,20 +1135,6 @@
 "sector": "retail"
 },
 {
-"id": "gh:weee:8038134003",
-"company": "Weee! Inc",
-"title": "Senior Machine Learning Engineer",
-"role": "Data / AI",
-"location": "Fremont, California, United States",
-"mode": "Onsite/Hybrid",
-"years": 2,
-"link": "https://job-boards.greenhouse.io/weee/jobs/8038134003",
-"posted": "2026-10-20T12:16:25-04:00",
-"first_seen": "2026-10-28T14:39:35+00:00",
-"seeded": true,
-"sector": "retail"
-},
-{
 "id": "gh:attentive:4415182009",
 "company": "Attentive",
 "title": "Senior Director, Product Management (AI/ML)",
@@ -1088,20 +1144,6 @@
 "years": 3,
 "link": "https://job-boards.greenhouse.io/attentive/jobs/4415182009",
 "posted": "2026-09-29T10:44:17-04:00",
-"first_seen": "2026-10-28T14:39:35+00:00",
-"seeded": true,
-"sector": "retail"
-},
-{
-"id": "gh:harrys:8226536",
-"company": "Harry's",
-"title": "Manager, DTC Analytics",
-"role": "Data / AI",
-"location": "New York, NY",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://job-boards.greenhouse.io/harrys/jobs/8226536",
-"posted": "2026-09-23T11:26:57-04:00",
 "first_seen": "2026-10-28T14:39:35+00:00",
 "seeded": true,
 "sector": "retail"
@@ -2479,5 +2521,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-11-30T02:30:02+00:00"
+"updated": "2026-12-01T02:23:51+00:00"
 }
