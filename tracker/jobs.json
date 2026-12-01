@@ -1,6 +1,48 @@
 {
 "jobs": [
 {
+"id": "amz:10618245",
+"company": "Amazon",
+"title": "Data Engineer III - AMZ10479815",
+"role": "Data Engineer",
+"location": "Santa Clara, California, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10618245/data-engineer-iii-amz10479815",
+"posted": "December  1, 2026",
+"first_seen": "2026-12-01T19:44:19+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10617503",
+"company": "Amazon",
+"title": "Senior Financial Analyst, AWS WWSO Data & AI GTM Finance",
+"role": "Data / AI",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10617503/senior-financial-analyst-aws-wwso-data-ai-gtm-finance",
+"posted": "December  1, 2026",
+"first_seen": "2026-12-01T19:44:19+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "gh:anthropic:5495262008",
+"company": "Anthropic",
+"title": "Staff Forward Deployed Engineer, Life Sciences",
+"role": "FDE",
+"location": "San Francisco, CA | New York City, NY",
+"mode": "Onsite/Hybrid",
+"years": null,
+"link": "https://job-boards.greenhouse.io/anthropic/jobs/5495262008",
+"posted": "2026-12-01T12:21:43-05:00",
+"first_seen": "2026-12-01T19:44:19+00:00",
+"seeded": false,
+"sector": ""
+},
+{
 "id": "amz:10617213",
 "company": "Amazon",
 "title": "Business Analyst II (AMZ1526815)",
@@ -2521,5 +2563,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-01T02:23:51+00:00"
+"updated": "2026-12-01T19:44:19+00:00"
 }
