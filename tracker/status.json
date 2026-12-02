@@ -1,7 +1,6 @@
 {
  "errors": {
   "ashby:cursor": "HTTPError: HTTP Error 404: Not Found",
-  "greenhouse:andurilindustries": "TimeoutError: The read operation timed out",
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:xai": "HTTPError: HTTP Error 404: Not Found",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
@@ -220,6 +219,10 @@
    "matching": 8,
    "open": 735
   },
+  "greenhouse:andurilindustries": {
+   "matching": 11,
+   "open": 2619
+  },
   "greenhouse:anthropic": {
    "matching": 8,
    "open": 634
@@ -378,7 +381,7 @@
   },
   "greenhouse:intercom": {
    "matching": 7,
-   "open": 128
+   "open": 129
   },
   "greenhouse:janestreet": {
    "matching": 2,
@@ -394,7 +397,7 @@
   },
   "greenhouse:klaviyo": {
    "matching": 2,
-   "open": 125
+   "open": 127
   },
   "greenhouse:launchdarkly": {
    "matching": 0,
@@ -502,7 +505,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 294
+   "open": 295
   },
   "greenhouse:scaleai": {
    "matching": 5,
@@ -646,9 +649,9 @@
   }
  },
  "summary": {
-  "candidates": 318,
+  "candidates": 329,
   "kept": 181,
-  "sources_failed": 6,
-  "sources_ok": 159
+  "sources_failed": 5,
+  "sources_ok": 160
  }
 }
