@@ -1,6 +1,48 @@
 {
 "jobs": [
 {
+"id": "amz:10618439",
+"company": "Amazon",
+"title": "Software Development Engineer, Ads Data Manager",
+"role": "Data / AI",
+"location": "New York, New York, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10618439/software-development-engineer-ads-data-manager",
+"posted": "December  1, 2026",
+"first_seen": "2026-12-02T15:48:49+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "gh:intercom:8437871",
+"company": "Fin",
+"title": "Senior Forward Deployed Product Manager ",
+"role": "FDE",
+"location": "New York, New York",
+"mode": "Onsite/Hybrid",
+"years": null,
+"link": "https://job-boards.greenhouse.io/intercom/jobs/8437871",
+"posted": "2026-12-02T10:46:25-05:00",
+"first_seen": "2026-12-02T15:48:49+00:00",
+"seeded": false,
+"sector": ""
+},
+{
+"id": "gh:mercury:6275936004",
+"company": "Mercury",
+"title": "Senior Data Engineer",
+"role": "Data Engineer",
+"location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+"mode": "Remote",
+"years": null,
+"link": "https://job-boards.greenhouse.io/mercury/jobs/6275936004",
+"posted": "2026-12-01T15:54:29-05:00",
+"first_seen": "2026-12-02T15:48:49+00:00",
+"seeded": false,
+"sector": ""
+},
+{
 "id": "amz:10618245",
 "company": "Amazon",
 "title": "Data Engineer III - AMZ10479815",
@@ -211,20 +253,6 @@
 "sector": "retail"
 },
 {
-"id": "gh:intercom:8417303",
-"company": "Fin",
-"title": "Senior Forward Deployed Product Manager (NYC)",
-"role": "FDE",
-"location": "New York, New York",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://job-boards.greenhouse.io/intercom/jobs/8417303",
-"posted": "2026-11-25T11:15:38-05:00",
-"first_seen": "2026-11-25T23:15:56+00:00",
-"seeded": false,
-"sector": ""
-},
-{
 "id": "gh:doordashusa:8168866",
 "company": "DoorDash USA",
 "title": "Senior Security Data Engineer",
@@ -363,20 +391,6 @@
 "first_seen": "2026-11-24T21:09:59+00:00",
 "seeded": false,
 "sector": ""
-},
-{
-"id": "amz:10612303",
-"company": "Amazon",
-"title": "Software Development Engineer, Data, Communications Tech",
-"role": "Data / AI",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10612303/software-development-engineer-data-communications-tech",
-"posted": "November 24, 2026",
-"first_seen": "2026-11-24T01:15:33+00:00",
-"seeded": false,
-"sector": "retail"
 },
 {
 "id": "amz:10612171",
@@ -533,20 +547,6 @@
 "sector": "retail"
 },
 {
-"id": "ab:openai:019170f9-ae56-49fc-8450-f505d39180bb",
-"company": "openai",
-"title": "Manager, Data Engineering, Trust & Safety",
-"role": "Data Engineer",
-"location": "San Francisco (United States)",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://jobs.ashbyhq.com/openai/019170f9-ae56-49fc-8450-f505d39180bb",
-"posted": "2026-11-20T19:47:11.226+00:00",
-"first_seen": "2026-11-20T21:21:21+00:00",
-"seeded": false,
-"sector": ""
-},
-{
 "id": "gh:intercom:8405770",
 "company": "Fin",
 "title": "Forward Deployed Engineer",
@@ -587,20 +587,6 @@
 "first_seen": "2026-11-20T21:21:21+00:00",
 "seeded": false,
 "sector": ""
-},
-{
-"id": "amz:10609538",
-"company": "Amazon",
-"title": "Data Engineer II, Global Logistics, Exports",
-"role": "Data Engineer",
-"location": "Bellevue, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10609538/data-engineer-ii-global-logistics-exports",
-"posted": "November 19, 2026",
-"first_seen": "2026-11-19T23:38:48+00:00",
-"seeded": false,
-"sector": "retail"
 },
 {
 "id": "lv:outreach:b7eb292a-f68f-4266-b67a-049c6cafba48",
@@ -2241,20 +2227,6 @@
 "sector": ""
 },
 {
-"id": "gh:brex:8366850002",
-"company": "Brex",
-"title": "Data Engineer",
-"role": "Data Engineer",
-"location": "San Francisco, California, United States",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.brex.com/careers/8366850002?gh_jid=8366850002",
-"posted": "2026-01-08T17:13:05-05:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
 "id": "gh:vercel:5752684004",
 "company": "Vercel",
 "title": "Forward-Deployed Engineer\u00a0",
@@ -2563,5 +2535,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-01T19:44:19+00:00"
+"updated": "2026-12-02T15:48:49+00:00"
 }
