@@ -1,6 +1,34 @@
 {
 "jobs": [
 {
+"id": "gh:fivetran:8222366003",
+"company": "Fivetran ",
+"title": "Senior Staff Forward Deployed Engineer",
+"role": "FDE",
+"location": "Remote, California, United States, AMER",
+"mode": "Remote",
+"years": null,
+"link": "https://www.fivetran.com/careers/job?gh_jid=8222366003",
+"posted": "2026-12-03T10:08:54-05:00",
+"first_seen": "2026-12-03T17:33:57+00:00",
+"seeded": false,
+"sector": ""
+},
+{
+"id": "ab:openai:6a54037b-0a71-497c-b665-a9c35a806a19",
+"company": "openai",
+"title": "Learning Specialist, Forward-Deployed Engineering",
+"role": "FDE",
+"location": "San Francisco (United States)",
+"mode": "Hybrid",
+"years": null,
+"link": "https://jobs.ashbyhq.com/openai/6a54037b-0a71-497c-b665-a9c35a806a19",
+"posted": "2026-12-03T01:36:25.535+00:00",
+"first_seen": "2026-12-03T17:33:57+00:00",
+"seeded": false,
+"sector": ""
+},
+{
 "id": "amz:10618439",
 "company": "Amazon",
 "title": "Software Development Engineer, Ads Data Manager",
@@ -1037,20 +1065,6 @@
 "sector": ""
 },
 {
-"id": "gh:stripe:8189909",
-"company": "Stripe",
-"title": "Data Analyst, SF",
-"role": "Data Analyst",
-"location": "San Francisco",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://stripe.com/jobs/search?gh_jid=8189909",
-"posted": "2026-09-10T17:39:22-04:00",
-"first_seen": "2026-11-05T02:54:01+00:00",
-"seeded": false,
-"sector": ""
-},
-{
 "id": "gh:andurilindustries:4263030007",
 "company": "Anduril Industries",
 "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
@@ -1172,20 +1186,6 @@
 "years": 3,
 "link": "https://job-boards.greenhouse.io/attentive/jobs/4415182009",
 "posted": "2026-09-29T10:44:17-04:00",
-"first_seen": "2026-10-28T14:39:35+00:00",
-"seeded": true,
-"sector": "retail"
-},
-{
-"id": "gh:harrys:8167116",
-"company": "Harry's",
-"title": "Senior Manager, Retail Analytics - Walmart",
-"role": "Data / AI",
-"location": "New York, NY",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://job-boards.greenhouse.io/harrys/jobs/8167116",
-"posted": "2026-08-31T11:32:28-04:00",
 "first_seen": "2026-10-28T14:39:35+00:00",
 "seeded": true,
 "sector": "retail"
@@ -2535,5 +2535,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-02T15:48:49+00:00"
+"updated": "2026-12-03T17:33:57+00:00"
 }
