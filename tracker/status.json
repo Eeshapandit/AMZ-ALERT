@@ -1,6 +1,7 @@
 {
  "errors": {
   "ashby:cursor": "HTTPError: HTTP Error 404: Not Found",
+  "greenhouse:andurilindustries": "TimeoutError: The read operation timed out",
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:xai": "HTTPError: HTTP Error 404: Not Found",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
@@ -113,7 +114,7 @@
   },
   "ashby:openai": {
    "matching": 26,
-   "open": 877
+   "open": 878
   },
   "ashby:perplexity": {
    "matching": 0,
@@ -219,10 +220,6 @@
    "matching": 8,
    "open": 720
   },
-  "greenhouse:andurilindustries": {
-   "matching": 11,
-   "open": 2616
-  },
   "greenhouse:anthropic": {
    "matching": 8,
    "open": 649
@@ -313,7 +310,7 @@
   },
   "greenhouse:elastic": {
    "matching": 0,
-   "open": 364
+   "open": 363
   },
   "greenhouse:everlane": {
    "matching": 1,
@@ -425,7 +422,7 @@
   },
   "greenhouse:mongodb": {
    "matching": 1,
-   "open": 429
+   "open": 430
   },
   "greenhouse:monzo": {
    "matching": 0,
@@ -649,9 +646,9 @@
   }
  },
  "summary": {
-  "candidates": 326,
+  "candidates": 315,
   "kept": 181,
-  "sources_failed": 5,
-  "sources_ok": 160
+  "sources_failed": 6,
+  "sources_ok": 159
  }
 }
