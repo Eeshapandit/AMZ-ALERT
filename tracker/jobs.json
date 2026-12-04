@@ -1,6 +1,20 @@
 {
 "jobs": [
 {
+"id": "amz:10619478",
+"company": "Amazon",
+"title": "Business Analyst II, Inventory, Long Term Planning and Forecasting",
+"role": "Analyst",
+"location": "Bellevue, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10619478/business-analyst-ii-inventory-long-term-planning-and-forecasting",
+"posted": "December  3, 2026",
+"first_seen": "2026-12-04T09:17:44+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
 "id": "gh:fivetran:8222366003",
 "company": "Fivetran ",
 "title": "Senior Staff Forward Deployed Engineer",
@@ -388,20 +402,6 @@
 "years": 1,
 "link": "https://www.amazon.jobs/en/jobs/10612772/data-engineer-flex-analytics",
 "posted": "November 24, 2026",
-"first_seen": "2026-11-24T21:09:59+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
-"id": "amz:10517210",
-"company": "Amazon",
-"title": "Business Analyst, Relay Trust",
-"role": "Analyst",
-"location": "Bellevue, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10517210/business-analyst-relay-trust",
-"posted": "August 27, 2026",
 "first_seen": "2026-11-24T21:09:59+00:00",
 "seeded": false,
 "sector": "retail"
@@ -1415,20 +1415,6 @@
 "sector": ""
 },
 {
-"id": "gh:anthropic:5450099008",
-"company": "Anthropic",
-"title": "Data Engineer, Billing & Payments",
-"role": "Data Engineer",
-"location": "San Francisco, CA | New York City, NY",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://job-boards.greenhouse.io/anthropic/jobs/5450099008",
-"posted": "2026-10-12T15:03:03-04:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
 "id": "gh:coinbase:8175510",
 "company": "Coinbase",
 "title": "Forward Deployed Engineer Intern (HR Technology)",
@@ -1718,20 +1704,6 @@
 "years": null,
 "link": "https://job-boards.greenhouse.io/intercom/jobs/8185627",
 "posted": "2026-09-14T08:57:04-04:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
-"id": "gh:anthropic:5418610008",
-"company": "Anthropic",
-"title": "Data Engineer, GTM",
-"role": "Data Engineer",
-"location": "San Francisco, CA | New York City, NY",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://job-boards.greenhouse.io/anthropic/jobs/5418610008",
-"posted": "2026-09-08T22:30:44-04:00",
 "first_seen": "2026-10-28T14:15:32+00:00",
 "seeded": true,
 "sector": ""
@@ -2535,5 +2507,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-03T17:33:57+00:00"
+"updated": "2026-12-04T09:17:44+00:00"
 }
