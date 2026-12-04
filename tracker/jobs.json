@@ -1,6 +1,104 @@
 {
 "jobs": [
 {
+"id": "amz:10621166",
+"company": "Amazon",
+"title": "Data Engineer II",
+"role": "Data Engineer",
+"location": "Bellevue, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10621166/data-engineer-ii",
+"posted": "December  4, 2026",
+"first_seen": "2026-12-04T18:09:47+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "ab:baseten:114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
+"company": "baseten",
+"title": "Engineering Manager, Forward Deployed Engineering (LLM)",
+"role": "FDE",
+"location": "New York; New York (United States)",
+"mode": "Hybrid",
+"years": 1,
+"link": "https://jobs.ashbyhq.com/baseten/114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
+"posted": "2026-12-04T15:55:17.261+00:00",
+"first_seen": "2026-12-04T18:09:47+00:00",
+"seeded": false,
+"sector": ""
+},
+{
+"id": "gh:aloyoga:6280507004",
+"company": " ALO",
+"title": "Manager, Logistics Analytics & Performance",
+"role": "Data / AI",
+"location": "Warehouse 7, Montebello, CA (WH7)",
+"mode": "Onsite/Hybrid",
+"years": 2,
+"link": "https://boards.greenhouse.io/aloyoga/jobs/6280507004?gh_jid=6280507004",
+"posted": "2026-12-04T12:58:57-05:00",
+"first_seen": "2026-12-04T18:09:47+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "gh:gleanwork:4760897005",
+"company": "Glean",
+"title": "Forward Deployed Product Manager, Financial Services",
+"role": "FDE",
+"location": "Remote - US",
+"mode": "Remote",
+"years": null,
+"link": "https://job-boards.greenhouse.io/gleanwork/jobs/4760897005",
+"posted": "2026-12-04T12:48:50-05:00",
+"first_seen": "2026-12-04T18:09:47+00:00",
+"seeded": false,
+"sector": ""
+},
+{
+"id": "gh:gleanwork:4760878005",
+"company": "Glean",
+"title": "Forward Deployed Product Manager, Life Sciences",
+"role": "FDE",
+"location": "Remote - US",
+"mode": "Remote",
+"years": null,
+"link": "https://job-boards.greenhouse.io/gleanwork/jobs/4760878005",
+"posted": "2026-12-04T12:35:51-05:00",
+"first_seen": "2026-12-04T18:09:47+00:00",
+"seeded": false,
+"sector": ""
+},
+{
+"id": "gh:gleanwork:4659407005",
+"company": "Glean",
+"title": "Forward Deployed Product Manager, Healthcare",
+"role": "FDE",
+"location": "Remote - US",
+"mode": "Remote",
+"years": null,
+"link": "https://job-boards.greenhouse.io/gleanwork/jobs/4659407005",
+"posted": "2026-02-09T13:15:20-05:00",
+"first_seen": "2026-12-04T18:09:47+00:00",
+"seeded": false,
+"sector": ""
+},
+{
+"id": "gh:gleanwork:4651950005",
+"company": "Glean",
+"title": "Forward Deployed Product Manager",
+"role": "FDE",
+"location": "Remote - US",
+"mode": "Remote",
+"years": null,
+"link": "https://job-boards.greenhouse.io/gleanwork/jobs/4651950005",
+"posted": "2026-01-21T13:25:15-05:00",
+"first_seen": "2026-12-04T18:09:47+00:00",
+"seeded": false,
+"sector": ""
+},
+{
 "id": "amz:10619478",
 "company": "Amazon",
 "title": "Business Analyst II, Inventory, Long Term Planning and Forecasting",
@@ -575,20 +673,6 @@
 "sector": "retail"
 },
 {
-"id": "gh:intercom:8405770",
-"company": "Fin",
-"title": "Forward Deployed Engineer",
-"role": "FDE",
-"location": "New York, New York",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://job-boards.greenhouse.io/intercom/jobs/8405770",
-"posted": "2026-11-20T09:33:55-05:00",
-"first_seen": "2026-11-20T21:21:21+00:00",
-"seeded": false,
-"sector": ""
-},
-{
 "id": "ab:cursor:9f5d7596-501a-4934-9a25-daba53412e95",
 "company": "cursor",
 "title": "Regional Director, Forward Deployed Engineering - Financial Services",
@@ -1091,20 +1175,6 @@
 "first_seen": "2026-11-02T19:25:46+00:00",
 "seeded": false,
 "sector": "retail"
-},
-{
-"id": "gh:intercom:8333690",
-"company": "Fin",
-"title": "Forward Deployed Engineer",
-"role": "FDE",
-"location": "San Francisco, California",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://job-boards.greenhouse.io/intercom/jobs/8333690",
-"posted": "2026-10-30T07:51:29-04:00",
-"first_seen": "2026-10-30T14:04:26+00:00",
-"seeded": false,
-"sector": ""
 },
 {
 "id": "amz:10592660",
@@ -2507,5 +2577,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-04T09:17:44+00:00"
+"updated": "2026-12-04T18:09:47+00:00"
 }
