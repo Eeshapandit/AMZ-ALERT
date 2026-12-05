@@ -5,6 +5,7 @@
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:xai": "HTTPError: HTTP Error 404: Not Found",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
+  "lever:lyrahealth": "TimeoutError: The read operation timed out",
   "lever:mistral": "HTTPError: HTTP Error 404: Not Found"
  },
  "ok": {
@@ -154,7 +155,7 @@
   },
   "ashby:replit": {
    "matching": 1,
-   "open": 37
+   "open": 38
   },
   "ashby:rogo": {
    "matching": 10,
@@ -604,10 +605,6 @@
    "matching": 0,
    "open": 37
   },
-  "lever:lyrahealth": {
-   "matching": 0,
-   "open": 408
-  },
   "lever:matchgroup": {
    "matching": 1,
    "open": 74
@@ -648,7 +645,7 @@
  "summary": {
   "candidates": 320,
   "kept": 185,
-  "sources_failed": 6,
-  "sources_ok": 159
+  "sources_failed": 7,
+  "sources_ok": 158
  }
 }
