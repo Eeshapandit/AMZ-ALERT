@@ -1,6 +1,34 @@
 {
 "jobs": [
 {
+"id": "gh:intercom:8405770",
+"company": "Fin",
+"title": "Forward Deployed Engineer",
+"role": "FDE",
+"location": "New York, New York",
+"mode": "Onsite/Hybrid",
+"years": null,
+"link": "https://job-boards.greenhouse.io/intercom/jobs/8405770",
+"posted": "2026-11-20T09:33:55-05:00",
+"first_seen": "2026-12-05T23:47:40+00:00",
+"seeded": false,
+"sector": ""
+},
+{
+"id": "gh:intercom:8333690",
+"company": "Fin",
+"title": "Forward Deployed Engineer",
+"role": "FDE",
+"location": "San Francisco, California",
+"mode": "Onsite/Hybrid",
+"years": null,
+"link": "https://job-boards.greenhouse.io/intercom/jobs/8333690",
+"posted": "2026-10-30T07:51:29-04:00",
+"first_seen": "2026-12-05T23:47:40+00:00",
+"seeded": false,
+"sector": ""
+},
+{
 "id": "gh:gleanwork:4761010005",
 "company": "Glean",
 "title": "Forward Deployed Product Manager, Manufacturing",
@@ -2563,5 +2591,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-05T08:56:40+00:00"
+"updated": "2026-12-05T23:47:40+00:00"
 }

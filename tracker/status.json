@@ -202,7 +202,7 @@
   },
   "greenhouse:affirm": {
    "matching": 0,
-   "open": 225
+   "open": 226
   },
   "greenhouse:airbnb": {
    "matching": 0,
@@ -254,7 +254,7 @@
   },
   "greenhouse:brex": {
    "matching": 0,
-   "open": 262
+   "open": 260
   },
   "greenhouse:carta": {
    "matching": 0,
@@ -377,8 +377,8 @@
    "open": 104
   },
   "greenhouse:intercom": {
-   "matching": 5,
-   "open": 127
+   "matching": 7,
+   "open": 130
   },
   "greenhouse:janestreet": {
    "matching": 2,
@@ -418,7 +418,7 @@
   },
   "greenhouse:mixpanel": {
    "matching": 0,
-   "open": 36
+   "open": 35
   },
   "greenhouse:mongodb": {
    "matching": 1,
@@ -466,7 +466,7 @@
   },
   "greenhouse:peloton": {
    "matching": 0,
-   "open": 48
+   "open": 46
   },
   "greenhouse:pinterest": {
    "matching": 2,
@@ -490,7 +490,7 @@
   },
   "greenhouse:robinhood": {
    "matching": 0,
-   "open": 181
+   "open": 179
   },
   "greenhouse:roblox": {
    "matching": 2,
@@ -502,7 +502,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 291
+   "open": 292
   },
   "greenhouse:scaleai": {
    "matching": 5,
@@ -550,7 +550,7 @@
   },
   "greenhouse:twilio": {
    "matching": 0,
-   "open": 102
+   "open": 103
   },
   "greenhouse:twitch": {
    "matching": 0,
@@ -646,8 +646,8 @@
   }
  },
  "summary": {
-  "candidates": 318,
-  "kept": 183,
+  "candidates": 320,
+  "kept": 185,
   "sources_failed": 6,
   "sources_ok": 159
  }
