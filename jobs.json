@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05T04:40:42+00:00",
+ "updated": "2026-12-05T13:52:07+00:00",
  "jobs": [
+  {
+   "id": "10621627",
+   "title": "Hardware Commodity Specialist, IPS Regional Planning (Americas)",
+   "location": "Herndon, Virginia, USA",
+   "team": "aws",
+   "posted_date": "December  5, 2026",
+   "years": null,
+   "link": "https://www.amazon.jobs/en/jobs/10621627/hardware-commodity-specialist-ips-regional-planning-americas",
+   "query": "data",
+   "first_seen": "2026-12-05T13:52:07+00:00",
+   "seeded": false
+  },
   {
    "id": "10604286",
    "title": "Business Analyst III - AMZ28201.1",
@@ -11987,18 +11999,6 @@
    "link": "https://www.amazon.jobs/en/jobs/10606680/software-development-engineer-neuron-developer-experiences-team",
    "query": "machine learning",
    "first_seen": "2026-11-17T03:54:03+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10606564",
-   "title": "Robotics SW Engineer , Velocity",
-   "location": "Westborough, Massachusetts, USA",
-   "team": "subsidiaries",
-   "posted_date": "November 16, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10606564/robotics-sw-engineer-velocity",
-   "query": "data",
-   "first_seen": "2026-11-16T21:07:41+00:00",
    "seeded": false
   }
  ]
