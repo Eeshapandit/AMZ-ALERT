@@ -278,7 +278,7 @@
   },
   "greenhouse:databricks": {
    "matching": 21,
-   "open": 847
+   "open": 846
   },
   "greenhouse:datadog": {
    "matching": 2,
@@ -310,7 +310,7 @@
   },
   "greenhouse:elastic": {
    "matching": 0,
-   "open": 364
+   "open": 366
   },
   "greenhouse:everlane": {
    "matching": 1,
@@ -446,7 +446,7 @@
   },
   "greenhouse:okta": {
    "matching": 1,
-   "open": 360
+   "open": 359
   },
   "greenhouse:optiver": {
    "matching": 0,
@@ -502,7 +502,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 292
+   "open": 291
   },
   "greenhouse:scaleai": {
    "matching": 5,
@@ -542,7 +542,7 @@
   },
   "greenhouse:toast": {
    "matching": 0,
-   "open": 293
+   "open": 294
   },
   "greenhouse:togetherai": {
    "matching": 3,
