@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-05T13:52:07+00:00",
+ "updated": "2026-12-06T19:30:48+00:00",
  "jobs": [
+  {
+   "id": "10621664",
+   "title": "Infra Delivery Install Technician",
+   "location": "Canton, Mississippi, USA",
+   "team": "aws",
+   "posted_date": "December  6, 2026",
+   "years": 1,
+   "link": "https://www.amazon.jobs/en/jobs/10621664/infra-delivery-install-technician",
+   "query": "data",
+   "first_seen": "2026-12-06T19:30:48+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10621666",
+   "title": "Infra Delivery Install Technician",
+   "location": "Canton, Mississippi, USA",
+   "team": "aws",
+   "posted_date": "December  6, 2026",
+   "years": 1,
+   "link": "https://www.amazon.jobs/en/jobs/10621666/infra-delivery-install-technician",
+   "query": "data",
+   "first_seen": "2026-12-06T19:30:48+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10621665",
+   "title": "Infra Delivery Install Technician",
+   "location": "Canton, Mississippi, USA",
+   "team": "aws",
+   "posted_date": "December  6, 2026",
+   "years": 1,
+   "link": "https://www.amazon.jobs/en/jobs/10621665/infra-delivery-install-technician",
+   "query": "data",
+   "first_seen": "2026-12-06T19:30:48+00:00",
+   "seeded": false
+  },
   {
    "id": "10621627",
    "title": "Hardware Commodity Specialist, IPS Regional Planning (Americas)",
@@ -11962,42 +11998,6 @@
    "years": 2,
    "link": "https://www.amazon.jobs/en/jobs/10606674/hr-partner-human-resources-nacf",
    "query": "analytics",
-   "first_seen": "2026-11-17T03:54:03+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10606607",
-   "title": "Site EHS Manager II",
-   "location": "Spokane Valley, Washington, USA",
-   "team": "fulfillment-and-operations",
-   "posted_date": "November 16, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10606607/site-ehs-manager-ii",
-   "query": "analytics",
-   "first_seen": "2026-11-17T03:54:03+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10599974",
-   "title": "Sr. Product Manager - Tech, Digital Acceleration",
-   "location": "Bellevue, Washington, USA",
-   "team": "entertainment",
-   "posted_date": "November 16, 2026",
-   "years": null,
-   "link": "https://www.amazon.jobs/en/jobs/10599974/sr-product-manager-tech-digital-acceleration",
-   "query": "business intelligence",
-   "first_seen": "2026-11-17T03:54:03+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10606680",
-   "title": "Software Development Engineer, Neuron Developer Experiences Team",
-   "location": "Seattle, Washington, USA",
-   "team": "annapurna",
-   "posted_date": "November 16, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10606680/software-development-engineer-neuron-developer-experiences-team",
-   "query": "machine learning",
    "first_seen": "2026-11-17T03:54:03+00:00",
    "seeded": false
   }
