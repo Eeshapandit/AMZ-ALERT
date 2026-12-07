@@ -22,7 +22,7 @@
   },
   "ashby:ambiencehealthcare": {
    "matching": 0,
-   "open": 18
+   "open": 17
   },
   "ashby:astronomer": {
    "matching": 0,
@@ -42,7 +42,7 @@
   },
   "ashby:cohere": {
    "matching": 1,
-   "open": 113
+   "open": 112
   },
   "ashby:confluent": {
    "matching": 0,
@@ -66,7 +66,7 @@
   },
   "ashby:harvey": {
    "matching": 6,
-   "open": 367
+   "open": 369
   },
   "ashby:hex": {
    "matching": 0,
@@ -114,7 +114,7 @@
   },
   "ashby:openai": {
    "matching": 26,
-   "open": 884
+   "open": 883
   },
   "ashby:perplexity": {
    "matching": 0,
@@ -153,8 +153,8 @@
    "open": 185
   },
   "ashby:replit": {
-   "matching": 1,
-   "open": 38
+   "matching": 0,
+   "open": 36
   },
   "ashby:rogo": {
    "matching": 10,
@@ -166,7 +166,7 @@
   },
   "ashby:sierra": {
    "matching": 0,
-   "open": 203
+   "open": 201
   },
   "ashby:suno": {
    "matching": 0,
@@ -178,7 +178,7 @@
   },
   "ashby:tennr": {
    "matching": 5,
-   "open": 24
+   "open": 23
   },
   "ashby:vanta": {
    "matching": 0,
@@ -214,11 +214,11 @@
   },
   "greenhouse:aloyoga": {
    "matching": 9,
-   "open": 667
+   "open": 668
   },
   "greenhouse:andurilindustries": {
    "matching": 9,
-   "open": 2601
+   "open": 2599
   },
   "greenhouse:anthropic": {
    "matching": 5,
@@ -278,11 +278,11 @@
   },
   "greenhouse:databricks": {
    "matching": 21,
-   "open": 845
+   "open": 846
   },
   "greenhouse:datadog": {
    "matching": 2,
-   "open": 392
+   "open": 391
   },
   "greenhouse:discord": {
    "matching": 3,
@@ -338,7 +338,7 @@
   },
   "greenhouse:gitlab": {
    "matching": 0,
-   "open": 231
+   "open": 229
   },
   "greenhouse:gleanwork": {
    "matching": 9,
@@ -366,7 +366,7 @@
   },
   "greenhouse:hellofresh": {
    "matching": 0,
-   "open": 356
+   "open": 358
   },
   "greenhouse:imc": {
    "matching": 0,
@@ -446,7 +446,7 @@
   },
   "greenhouse:okta": {
    "matching": 1,
-   "open": 358
+   "open": 359
   },
   "greenhouse:optiver": {
    "matching": 0,
@@ -502,7 +502,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 298
+   "open": 299
   },
   "greenhouse:scaleai": {
    "matching": 5,
@@ -530,7 +530,7 @@
   },
   "greenhouse:stripe": {
    "matching": 5,
-   "open": 750
+   "open": 751
   },
   "greenhouse:sweetgreen": {
    "matching": 0,
@@ -590,7 +590,7 @@
   },
   "greenhouse:zscaler": {
    "matching": 1,
-   "open": 369
+   "open": 368
   },
   "lever:binance": {
    "matching": 0,
@@ -646,7 +646,7 @@
   }
  },
  "summary": {
-  "candidates": 321,
+  "candidates": 320,
   "kept": 185,
   "sources_failed": 6,
   "sources_ok": 159
