@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06T19:30:48+00:00",
+ "updated": "2026-12-07T01:29:02+00:00",
  "jobs": [
+  {
+   "id": "10621691",
+   "title": "Decom Tech, ADC InfraOps Decom",
+   "location": "San Antonio, Texas, USA",
+   "team": "aws",
+   "posted_date": "December  7, 2026",
+   "years": null,
+   "link": "https://www.amazon.jobs/en/jobs/10621691/decom-tech-adc-infraops-decom",
+   "query": "data",
+   "first_seen": "2026-12-07T01:29:02+00:00",
+   "seeded": false
+  },
   {
    "id": "10621664",
    "title": "Infra Delivery Install Technician",
@@ -11986,18 +11998,6 @@
    "years": 3,
    "link": "https://www.amazon.jobs/en/jobs/10604993/data-engineer-ii-ame-outbound",
    "query": "data engineer",
-   "first_seen": "2026-11-17T03:54:03+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10606674",
-   "title": "HR Partner, Human Resources, NACF",
-   "location": "Tallahassee, Florida, USA",
-   "team": "pxt",
-   "posted_date": "November 16, 2026",
-   "years": 2,
-   "link": "https://www.amazon.jobs/en/jobs/10606674/hr-partner-human-resources-nacf",
-   "query": "analytics",
    "first_seen": "2026-11-17T03:54:03+00:00",
    "seeded": false
   }
