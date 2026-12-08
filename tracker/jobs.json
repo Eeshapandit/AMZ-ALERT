@@ -351,20 +351,6 @@
 "sector": "retail"
 },
 {
-"id": "amz:10607219",
-"company": "Amazon",
-"title": "Data Engineer, Amazon Customer Service",
-"role": "Data Engineer",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 1,
-"link": "https://www.amazon.jobs/en/jobs/10607219/data-engineer-amazon-customer-service",
-"posted": "November 17, 2026",
-"first_seen": "2026-12-01T02:23:51+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "amz:10616076",
 "company": "Amazon",
 "title": "Data Engineer I, SPIV Data Engineering",
@@ -559,20 +545,6 @@
 "first_seen": "2026-11-24T21:09:59+00:00",
 "seeded": false,
 "sector": "retail"
-},
-{
-"id": "gh:databricks:8907988002",
-"company": "Databricks",
-"title": "Associate Forward Deployed Engineer",
-"role": "FDE",
-"location": "New York City, New York",
-"mode": "Onsite/Hybrid",
-"years": 2,
-"link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8907988002",
-"posted": "2026-10-22T09:31:19-04:00",
-"first_seen": "2026-11-24T21:09:59+00:00",
-"seeded": false,
-"sector": ""
 },
 {
 "id": "amz:10612171",
@@ -2073,48 +2045,6 @@
 "sector": ""
 },
 {
-"id": "ab:harvey:f8857e81-4062-4669-a7e3-7b73b114979b",
-"company": "harvey",
-"title": "CX Data Analyst",
-"role": "Data Analyst",
-"location": "New York (USA)",
-"mode": "Hybrid",
-"years": 2,
-"link": "https://jobs.ashbyhq.com/harvey/f8857e81-4062-4669-a7e3-7b73b114979b",
-"posted": "2026-06-15T20:19:44.526+00:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
-"id": "ab:harvey:e69f2050-b4c0-4fbb-9852-2c60d2adbb45",
-"company": "harvey",
-"title": "CX Data Analyst",
-"role": "Data Analyst",
-"location": "Remote (United States)",
-"mode": "Remote",
-"years": 2,
-"link": "https://jobs.ashbyhq.com/harvey/e69f2050-b4c0-4fbb-9852-2c60d2adbb45",
-"posted": "2026-06-15T20:19:41.684+00:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
-"id": "ab:harvey:ecfc45be-fc15-4c16-a419-509c998b6c80",
-"company": "harvey",
-"title": "CX Data Analyst",
-"role": "Data Analyst",
-"location": "San Francisco (USA)",
-"mode": "Hybrid",
-"years": 2,
-"link": "https://jobs.ashbyhq.com/harvey/ecfc45be-fc15-4c16-a419-509c998b6c80",
-"posted": "2026-06-15T20:19:24.236+00:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
 "id": "gh:stripe:7947546",
 "company": "Stripe",
 "title": "Engineering Manager, Forward Deployed (Privy)",
@@ -2591,5 +2521,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-05T23:47:40+00:00"
+"updated": "2026-12-08T02:31:06+00:00"
 }
