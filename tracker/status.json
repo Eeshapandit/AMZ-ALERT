@@ -310,7 +310,7 @@
   },
   "greenhouse:elastic": {
    "matching": 0,
-   "open": 366
+   "open": 365
   },
   "greenhouse:everlane": {
    "matching": 1,
@@ -378,7 +378,7 @@
   },
   "greenhouse:intercom": {
    "matching": 7,
-   "open": 130
+   "open": 129
   },
   "greenhouse:janestreet": {
    "matching": 2,
