@@ -1,6 +1,62 @@
 {
 "jobs": [
 {
+"id": "amz:10607219",
+"company": "Amazon",
+"title": "Data Engineer, Amazon Customer Service",
+"role": "Data Engineer",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 1,
+"link": "https://www.amazon.jobs/en/jobs/10607219/data-engineer-amazon-customer-service",
+"posted": "November 17, 2026",
+"first_seen": "2026-12-09T00:20:38+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10618370",
+"company": "Amazon",
+"title": "Forward Deployed Engineer, AWS Forward Deployed Engineering ",
+"role": "FDE",
+"location": "New York, New York, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10618370/forward-deployed-engineer-aws-forward-deployed-engineering",
+"posted": "December  8, 2026",
+"first_seen": "2026-12-09T00:20:38+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10517210",
+"company": "Amazon",
+"title": "Business Analyst, Relay Trust",
+"role": "Analyst",
+"location": "Bellevue, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10517210/business-analyst-relay-trust",
+"posted": "August 27, 2026",
+"first_seen": "2026-12-09T00:20:38+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "gh:attentive:4539048009",
+"company": "Attentive",
+"title": "Engineering Manager, Data Centralization and Storage  ",
+"role": "Data / AI",
+"location": "New York, NY (Hybrid)",
+"mode": "Onsite/Hybrid",
+"years": null,
+"link": "https://job-boards.greenhouse.io/attentive/jobs/4539048009",
+"posted": "2026-12-08T11:59:56-05:00",
+"first_seen": "2026-12-09T00:20:38+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
 "id": "gh:intercom:8405770",
 "company": "Fin",
 "title": "Forward Deployed Engineer",
@@ -827,20 +883,6 @@
 "sector": "retail"
 },
 {
-"id": "amz:10606541",
-"company": "Amazon",
-"title": "Senior Software Development Engineer - Data Capture",
-"role": "Data / AI",
-"location": "Newark, New Jersey, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10606541/senior-software-development-engineer-data-capture",
-"posted": "November 17, 2026",
-"first_seen": "2026-11-18T01:58:29+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "ab:benchling:c97e5668-29ee-4810-b7cc-35331ac123f5",
 "company": "benchling",
 "title": "Data Engineer",
@@ -1527,20 +1569,6 @@
 "sector": ""
 },
 {
-"id": "ab:harvey:43c6e218-ea85-4519-b2fe-dd188ff3234f",
-"company": "harvey",
-"title": "Forward Deployed Finance Engineer, Private Credit",
-"role": "FDE",
-"location": "New York (USA)",
-"mode": "Hybrid",
-"years": null,
-"link": "https://jobs.ashbyhq.com/harvey/43c6e218-ea85-4519-b2fe-dd188ff3234f",
-"posted": "2026-10-06T16:12:19.786+00:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
 "id": "ab:harvey:576271e5-a578-40de-8706-b8d932b5788c",
 "company": "harvey",
 "title": "Forward Deployed Finance Engineer, Real Estate",
@@ -1662,20 +1690,6 @@
 "years": null,
 "link": "https://jobs.ashbyhq.com/cursor/9b897011-11bc-4d8f-beb4-d2155d36e941",
 "posted": "2026-09-23T15:41:05.246+00:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
-"id": "gh:figma:6178851004",
-"company": "Figma",
-"title": "Data Engineer Intern (2027)",
-"role": "Data Engineer",
-"location": "San Francisco, CA \u2022 New York, NY",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004",
-"posted": "2026-09-23T15:30:27-04:00",
 "first_seen": "2026-10-28T14:15:32+00:00",
 "seeded": true,
 "sector": ""
@@ -2521,5 +2535,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-08T02:31:06+00:00"
+"updated": "2026-12-09T00:20:38+00:00"
 }
