@@ -1,6 +1,34 @@
 {
 "jobs": [
 {
+"id": "gh:attentive:4544306009",
+"company": "Attentive",
+"title": "Lead Product Manager, Agentic Platform Data Products",
+"role": "Data / AI",
+"location": "New York, NY (Hybrid)",
+"mode": "Onsite/Hybrid",
+"years": null,
+"link": "https://job-boards.greenhouse.io/attentive/jobs/4544306009",
+"posted": "2026-12-09T12:26:31-05:00",
+"first_seen": "2026-12-10T01:47:50+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "gh:toast:8300025",
+"company": "Toast",
+"title": "Data Analyst",
+"role": "Data Analyst",
+"location": "Remote - US",
+"mode": "Remote",
+"years": 3,
+"link": "https://careers.toasttab.com/jobs?gh_jid=8300025",
+"posted": "2026-10-27T10:07:53-04:00",
+"first_seen": "2026-12-10T01:47:50+00:00",
+"seeded": false,
+"sector": ""
+},
+{
 "id": "amz:10607219",
 "company": "Amazon",
 "title": "Data Engineer, Amazon Customer Service",
@@ -24,20 +52,6 @@
 "years": 3,
 "link": "https://www.amazon.jobs/en/jobs/10618370/forward-deployed-engineer-aws-forward-deployed-engineering",
 "posted": "December  8, 2026",
-"first_seen": "2026-12-09T00:20:38+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
-"id": "amz:10517210",
-"company": "Amazon",
-"title": "Business Analyst, Relay Trust",
-"role": "Analyst",
-"location": "Bellevue, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10517210/business-analyst-relay-trust",
-"posted": "August 27, 2026",
 "first_seen": "2026-12-09T00:20:38+00:00",
 "seeded": false,
 "sector": "retail"
@@ -211,20 +225,6 @@
 "sector": ""
 },
 {
-"id": "amz:10619478",
-"company": "Amazon",
-"title": "Business Analyst II, Inventory, Long Term Planning and Forecasting",
-"role": "Analyst",
-"location": "Bellevue, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10619478/business-analyst-ii-inventory-long-term-planning-and-forecasting",
-"posted": "December  3, 2026",
-"first_seen": "2026-12-04T09:17:44+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "gh:fivetran:8222366003",
 "company": "Fivetran ",
 "title": "Senior Staff Forward Deployed Engineer",
@@ -276,20 +276,6 @@
 "years": null,
 "link": "https://job-boards.greenhouse.io/intercom/jobs/8437871",
 "posted": "2026-12-02T10:46:25-05:00",
-"first_seen": "2026-12-02T15:48:49+00:00",
-"seeded": false,
-"sector": ""
-},
-{
-"id": "gh:mercury:6275936004",
-"company": "Mercury",
-"title": "Senior Data Engineer",
-"role": "Data Engineer",
-"location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-"mode": "Remote",
-"years": null,
-"link": "https://job-boards.greenhouse.io/mercury/jobs/6275936004",
-"posted": "2026-12-01T15:54:29-05:00",
 "first_seen": "2026-12-02T15:48:49+00:00",
 "seeded": false,
 "sector": ""
@@ -373,20 +359,6 @@
 "mode": "Onsite/Hybrid",
 "years": 3,
 "link": "https://www.amazon.jobs/en/jobs/10617133/software-development-engineer-ii-intelligence-data-services-amazon-leo",
-"posted": "November 30, 2026",
-"first_seen": "2026-12-01T02:23:51+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
-"id": "amz:10609725",
-"company": "Amazon",
-"title": "Data Engineer, Prime Video Partner Experience",
-"role": "Data Engineer",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10609725/data-engineer-prime-video-partner-experience",
 "posted": "November 30, 2026",
 "first_seen": "2026-12-01T02:23:51+00:00",
 "seeded": false,
@@ -729,20 +701,6 @@
 "sector": "retail"
 },
 {
-"id": "amz:10610327",
-"company": "Amazon",
-"title": "Data Engineer I",
-"role": "Data Engineer",
-"location": "Bellevue, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 1,
-"link": "https://www.amazon.jobs/en/jobs/10610327/data-engineer-i",
-"posted": "November 20, 2026",
-"first_seen": "2026-11-20T21:21:21+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "amz:10608031",
 "company": "Amazon",
 "title": "Business Intelligence Engineer II - AMZ10563803",
@@ -1009,20 +967,6 @@
 "sector": ""
 },
 {
-"id": "gh:zscaler:5282847007",
-"company": "Zscaler",
-"title": "Principal GenAI Data Engineer ",
-"role": "Data Engineer",
-"location": "Bellevue, Washington, USA; Santa Clara, California, USA",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://job-boards.greenhouse.io/zscaler/jobs/5282847007",
-"posted": "2026-11-11T16:26:58-05:00",
-"first_seen": "2026-11-11T22:51:06+00:00",
-"seeded": false,
-"sector": ""
-},
-{
 "id": "ab:pika:3800dd06-4d34-4557-a038-b8cda5980b6c",
 "company": "pika",
 "title": "Forward Deployed Engineer, Applied AI",
@@ -1116,20 +1060,6 @@
 "years": null,
 "link": "https://boards.greenhouse.io/aloyoga/jobs/6250252004?gh_jid=6250252004",
 "posted": "2026-11-05T17:58:46-05:00",
-"first_seen": "2026-11-05T23:41:21+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
-"id": "gh:aloyoga:6250250004",
-"company": " ALO",
-"title": "Senior Data Engineer",
-"role": "Data Engineer",
-"location": "Beverly Hills LAND, Beverly Hills, CA (HQ-L)",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://boards.greenhouse.io/aloyoga/jobs/6250250004?gh_jid=6250250004",
-"posted": "2026-11-05T17:55:32-05:00",
 "first_seen": "2026-11-05T23:41:21+00:00",
 "seeded": false,
 "sector": "retail"
@@ -1644,7 +1574,7 @@
 "title": "Data Engineer",
 "role": "Data Engineer",
 "location": "New York City Office (USA)",
-"mode": "Onsite/Hybrid",
+"mode": "Hybrid",
 "years": 3,
 "link": "https://jobs.ashbyhq.com/tennr/ce18e908-3e76-4828-a95d-ef98569937e0",
 "posted": "2026-09-28T13:23:31.540+00:00",
@@ -1690,20 +1620,6 @@
 "years": null,
 "link": "https://jobs.ashbyhq.com/cursor/9b897011-11bc-4d8f-beb4-d2155d36e941",
 "posted": "2026-09-23T15:41:05.246+00:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
-"id": "gh:cloudflare:8043305",
-"company": "Cloudflare",
-"title": "Forward Deployed Engineer, Professional Services",
-"role": "FDE",
-"location": "Distributed",
-"mode": "Remote",
-"years": null,
-"link": "https://boards.greenhouse.io/cloudflare/jobs/8043305?gh_jid=8043305",
-"posted": "2026-09-23T15:27:31-04:00",
 "first_seen": "2026-10-28T14:15:32+00:00",
 "seeded": true,
 "sector": ""
@@ -2535,5 +2451,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-09T00:20:38+00:00"
+"updated": "2026-12-10T01:47:50+00:00"
 }
