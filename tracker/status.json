@@ -114,7 +114,7 @@
   },
   "ashby:openai": {
    "matching": 23,
-   "open": 884
+   "open": 885
   },
   "ashby:perplexity": {
    "matching": 0,
@@ -134,7 +134,7 @@
   },
   "ashby:plaid": {
    "matching": 1,
-   "open": 141
+   "open": 140
   },
   "ashby:poshmark": {
    "matching": 1,
@@ -454,7 +454,7 @@
   },
   "greenhouse:oscar": {
    "matching": 2,
-   "open": 164
+   "open": 163
   },
   "greenhouse:pagerduty": {
    "matching": 2,
