@@ -9,8 +9,8 @@
  },
  "ok": {
   "amazon:amazon": {
-   "matching": 80,
-   "open": 224
+   "matching": 79,
+   "open": 223
   },
   "ashby:abridge": {
    "matching": 0,
@@ -366,7 +366,7 @@
   },
   "greenhouse:hellofresh": {
    "matching": 0,
-   "open": 355
+   "open": 354
   },
   "greenhouse:imc": {
    "matching": 0,
@@ -434,7 +434,7 @@
   },
   "greenhouse:newrelic": {
    "matching": 0,
-   "open": 39
+   "open": 40
   },
   "greenhouse:nextdoor": {
    "matching": 0,
@@ -646,8 +646,8 @@
   }
  },
  "summary": {
-  "candidates": 308,
-  "kept": 174,
+  "candidates": 307,
+  "kept": 173,
   "sources_failed": 6,
   "sources_ok": 159
  }

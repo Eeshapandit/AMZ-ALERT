@@ -995,20 +995,6 @@
 "sector": ""
 },
 {
-"id": "amz:10376511",
-"company": "Amazon",
-"title": "Business Analyst II, SPT Analytics",
-"role": "Analyst",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10376511/business-analyst-ii-spt-analytics",
-"posted": "March 25, 2026",
-"first_seen": "2026-11-06T18:25:40+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "gh:andurilindustries:5286897007",
 "company": "Anduril Industries",
 "title": "Forward Deployed Production Lead",
@@ -2437,5 +2423,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-10T16:01:47+00:00"
+"updated": "2026-12-10T16:03:48+00:00"
 }
