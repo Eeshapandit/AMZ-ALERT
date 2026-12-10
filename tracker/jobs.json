@@ -15,20 +15,6 @@
 "sector": "retail"
 },
 {
-"id": "gh:toast:8300025",
-"company": "Toast",
-"title": "Data Analyst",
-"role": "Data Analyst",
-"location": "Remote - US",
-"mode": "Remote",
-"years": 3,
-"link": "https://careers.toasttab.com/jobs?gh_jid=8300025",
-"posted": "2026-10-27T10:07:53-04:00",
-"first_seen": "2026-12-10T01:47:50+00:00",
-"seeded": false,
-"sector": ""
-},
-{
 "id": "amz:10607219",
 "company": "Amazon",
 "title": "Data Engineer, Amazon Customer Service",
@@ -2451,5 +2437,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-10T01:47:50+00:00"
+"updated": "2026-12-10T16:01:47+00:00"
 }
