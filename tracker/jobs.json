@@ -1,6 +1,62 @@
 {
 "jobs": [
 {
+"id": "amz:10612955",
+"company": "Amazon",
+"title": "Data Engineer, Infra-Finance Business intelligence & Transformations",
+"role": "Data Engineer",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10612955/data-engineer-infra-finance-business-intelligence-transformations",
+"posted": "November 24, 2026",
+"first_seen": "2026-12-11T08:01:43+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10625825",
+"company": "Amazon",
+"title": "Software Development Engineer II, Data Nexus",
+"role": "Data / AI",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10625825/software-development-engineer-ii-data-nexus",
+"posted": "December 10, 2026",
+"first_seen": "2026-12-11T08:01:43+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10625830",
+"company": "Amazon",
+"title": "Software Development Engineer II, Data Nexus",
+"role": "Data / AI",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10625830/software-development-engineer-ii-data-nexus",
+"posted": "December 10, 2026",
+"first_seen": "2026-12-11T08:01:43+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10625824",
+"company": "Amazon",
+"title": "Software Development Engineer II, Data Nexus",
+"role": "Data / AI",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10625824/software-development-engineer-ii-data-nexus",
+"posted": "December 10, 2026",
+"first_seen": "2026-12-11T08:01:43+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
 "id": "gh:attentive:4544306009",
 "company": "Attentive",
 "title": "Lead Product Manager, Agentic Platform Data Products",
@@ -547,20 +603,6 @@
 "sector": "retail"
 },
 {
-"id": "amz:10612772",
-"company": "Amazon",
-"title": "Data Engineer, Flex Analytics",
-"role": "Data Engineer",
-"location": "Bellevue, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 1,
-"link": "https://www.amazon.jobs/en/jobs/10612772/data-engineer-flex-analytics",
-"posted": "November 24, 2026",
-"first_seen": "2026-11-24T21:09:59+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "amz:10612171",
 "company": "Amazon",
 "title": "Data Engineer III - AMZ10486127",
@@ -855,20 +897,6 @@
 "sector": ""
 },
 {
-"id": "amz:10604286",
-"company": "Amazon",
-"title": "Business Analyst III - AMZ28201.1",
-"role": "Analyst",
-"location": "Bellevue, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 1,
-"link": "https://www.amazon.jobs/en/jobs/10604286/business-analyst-iii-amz28201-1",
-"posted": "November 13, 2026",
-"first_seen": "2026-11-16T19:32:09+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "ab:openai:2d1901e0-e5ad-4c2e-88f8-dd9d21257f62",
 "company": "openai",
 "title": "Data Engineering Manager, IO/Devices",
@@ -895,20 +923,6 @@
 "first_seen": "2026-11-14T01:44:08+00:00",
 "seeded": false,
 "sector": ""
-},
-{
-"id": "amz:10603661",
-"company": "Amazon",
-"title": "Business Analyst III - AMZ10563738",
-"role": "Analyst",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 1,
-"link": "https://www.amazon.jobs/en/jobs/10603661/business-analyst-iii-amz10563738",
-"posted": "November 12, 2026",
-"first_seen": "2026-11-13T21:33:50+00:00",
-"seeded": false,
-"sector": "retail"
 },
 {
 "id": "ab:tennr:5547643e-8d63-408d-a32d-d78491b27557",
@@ -2423,5 +2437,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-10T16:03:48+00:00"
+"updated": "2026-12-11T08:01:43+00:00"
 }
