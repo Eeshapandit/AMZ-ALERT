@@ -38,11 +38,11 @@
   },
   "ashby:cognition": {
    "matching": 4,
-   "open": 146
+   "open": 147
   },
   "ashby:cohere": {
    "matching": 2,
-   "open": 114
+   "open": 116
   },
   "ashby:confluent": {
    "matching": 0,
@@ -110,7 +110,7 @@
   },
   "ashby:omni": {
    "matching": 0,
-   "open": 30
+   "open": 28
   },
   "ashby:openai": {
    "matching": 21,
@@ -166,7 +166,7 @@
   },
   "ashby:sierra": {
    "matching": 0,
-   "open": 200
+   "open": 201
   },
   "ashby:suno": {
    "matching": 0,
@@ -214,15 +214,15 @@
   },
   "greenhouse:aloyoga": {
    "matching": 5,
-   "open": 436
+   "open": 434
   },
   "greenhouse:andurilindustries": {
    "matching": 9,
-   "open": 2639
+   "open": 2635
   },
   "greenhouse:anthropic": {
    "matching": 6,
-   "open": 716
+   "open": 718
   },
   "greenhouse:applovin": {
    "matching": 0,
@@ -266,7 +266,7 @@
   },
   "greenhouse:cloudflare": {
    "matching": 0,
-   "open": 552
+   "open": 551
   },
   "greenhouse:cockroachlabs": {
    "matching": 0,
@@ -274,7 +274,7 @@
   },
   "greenhouse:coinbase": {
    "matching": 5,
-   "open": 244
+   "open": 243
   },
   "greenhouse:databricks": {
    "matching": 16,
@@ -402,7 +402,7 @@
   },
   "greenhouse:lyft": {
    "matching": 0,
-   "open": 145
+   "open": 147
   },
   "greenhouse:mercari": {
    "matching": 0,
@@ -446,7 +446,7 @@
   },
   "greenhouse:okta": {
    "matching": 1,
-   "open": 344
+   "open": 343
   },
   "greenhouse:optiver": {
    "matching": 0,
@@ -502,7 +502,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 316
+   "open": 314
   },
   "greenhouse:scaleai": {
    "matching": 5,
@@ -530,7 +530,7 @@
   },
   "greenhouse:stripe": {
    "matching": 6,
-   "open": 733
+   "open": 734
   },
   "greenhouse:sweetgreen": {
    "matching": 0,
@@ -542,7 +542,7 @@
   },
   "greenhouse:toast": {
    "matching": 0,
-   "open": 270
+   "open": 268
   },
   "greenhouse:togetherai": {
    "matching": 3,
@@ -550,7 +550,7 @@
   },
   "greenhouse:twilio": {
    "matching": 0,
-   "open": 109
+   "open": 111
   },
   "greenhouse:twitch": {
    "matching": 0,
@@ -570,7 +570,7 @@
   },
   "greenhouse:waymo": {
    "matching": 1,
-   "open": 333
+   "open": 332
   },
   "greenhouse:weee": {
    "matching": 0,
