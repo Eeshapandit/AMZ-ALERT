@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-13T02:19:32+00:00",
+ "updated": "2026-12-13T16:20:53+00:00",
  "jobs": [
+  {
+   "id": "10608855",
+   "title": "Data Center Chief Engineer",
+   "location": "Boling, Texas, USA",
+   "team": "aws",
+   "posted_date": "November 18, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10608855/data-center-chief-engineer",
+   "query": "data engineer",
+   "first_seen": "2026-12-13T16:20:53+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10627520",
+   "title": "Data Scientist, Central Data Engineering and Analytics, NA Stores",
+   "location": "Seattle, Washington, USA",
+   "team": "retail",
+   "posted_date": "December 13, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10627520/data-scientist-central-data-engineering-and-analytics-na-stores",
+   "query": "data scientist",
+   "first_seen": "2026-12-13T16:20:53+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10579730",
+   "title": "Data Engineer, Amazon Prime",
+   "location": "Seattle, Washington, USA",
+   "team": "retail",
+   "posted_date": "October 15, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10579730/data-engineer-amazon-prime",
+   "query": "data scientist",
+   "first_seen": "2026-12-13T16:20:53+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10522799",
+   "title": "Software Engineer II - AI/ML, AWS Neuron ",
+   "location": "Seattle, Washington, USA",
+   "team": "annapurna",
+   "posted_date": "August 31, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10522799/software-engineer-ii-ai-ml-aws-neuron",
+   "query": "AI engineer",
+   "first_seen": "2026-12-13T16:20:53+00:00",
+   "seeded": false
+  },
   {
    "id": "10627497",
    "title": "Customs Brokerage Specialist, ACT Destination Operations",
@@ -11949,54 +11997,6 @@
    "posted_date": "November 19, 2026",
    "years": null,
    "link": "https://www.amazon.jobs/en/jobs/10609557/solutions-architect-ii-amz10038309",
-   "query": "data",
-   "first_seen": "2026-11-20T01:14:59+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10609809",
-   "title": "Software Dev Engineer, Amazon Leo",
-   "location": "Redmond, Washington, USA",
-   "team": "alexa-and-amazon-devices",
-   "posted_date": "November 19, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10609809/software-dev-engineer-amazon-leo",
-   "query": "data",
-   "first_seen": "2026-11-20T01:14:59+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10609671",
-   "title": "Senior Economist, Pricing Science ",
-   "location": "Seattle, Washington, USA",
-   "team": "north-america-stores",
-   "posted_date": "November 19, 2026",
-   "years": null,
-   "link": "https://www.amazon.jobs/en/jobs/10609671/senior-economist-pricing-science",
-   "query": "data",
-   "first_seen": "2026-11-20T01:14:59+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10609844",
-   "title": " Infra Delivery Install Technician, Data Center Communities ",
-   "location": "Texas, USA",
-   "team": "aws",
-   "posted_date": "November 19, 2026",
-   "years": 1,
-   "link": "https://www.amazon.jobs/en/jobs/10609844/infra-delivery-install-technician-data-center-communities",
-   "query": "data",
-   "first_seen": "2026-11-20T01:14:59+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10609769",
-   "title": "Operations Manager, AMXL ",
-   "location": "Victorville, California, USA",
-   "team": "fulfillment-ops",
-   "posted_date": "November 19, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10609769/operations-manager-amxl",
    "query": "data",
    "first_seen": "2026-11-20T01:14:59+00:00",
    "seeded": false
