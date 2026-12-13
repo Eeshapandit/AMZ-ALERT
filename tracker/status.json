@@ -42,7 +42,7 @@
   },
   "ashby:cohere": {
    "matching": 2,
-   "open": 116
+   "open": 117
   },
   "ashby:confluent": {
    "matching": 0,
@@ -62,7 +62,7 @@
   },
   "ashby:elevenlabs": {
    "matching": 1,
-   "open": 84
+   "open": 83
   },
   "ashby:harvey": {
    "matching": 2,
@@ -114,7 +114,7 @@
   },
   "ashby:openai": {
    "matching": 21,
-   "open": 905
+   "open": 904
   },
   "ashby:perplexity": {
    "matching": 0,
@@ -274,7 +274,7 @@
   },
   "greenhouse:coinbase": {
    "matching": 5,
-   "open": 243
+   "open": 245
   },
   "greenhouse:databricks": {
    "matching": 16,
@@ -314,7 +314,7 @@
   },
   "greenhouse:everlane": {
    "matching": 1,
-   "open": 31
+   "open": 32
   },
   "greenhouse:faire": {
    "matching": 0,
@@ -426,7 +426,7 @@
   },
   "greenhouse:monzo": {
    "matching": 0,
-   "open": 66
+   "open": 65
   },
   "greenhouse:narvar": {
    "matching": 0,
@@ -470,7 +470,7 @@
   },
   "greenhouse:pinterest": {
    "matching": 2,
-   "open": 131
+   "open": 130
   },
   "greenhouse:point72": {
    "matching": 4,
@@ -486,7 +486,7 @@
   },
   "greenhouse:reformation": {
    "matching": 0,
-   "open": 138
+   "open": 137
   },
   "greenhouse:robinhood": {
    "matching": 0,
@@ -502,7 +502,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 314
+   "open": 315
   },
   "greenhouse:scaleai": {
    "matching": 5,
@@ -530,7 +530,7 @@
   },
   "greenhouse:stripe": {
    "matching": 6,
-   "open": 734
+   "open": 732
   },
   "greenhouse:sweetgreen": {
    "matching": 0,
@@ -590,7 +590,7 @@
   },
   "greenhouse:zscaler": {
    "matching": 0,
-   "open": 347
+   "open": 348
   },
   "lever:binance": {
    "matching": 0,
