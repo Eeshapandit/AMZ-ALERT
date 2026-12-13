@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-12T10:33:20+00:00",
+ "updated": "2026-12-13T02:19:32+00:00",
  "jobs": [
+  {
+   "id": "10627497",
+   "title": "Customs Brokerage Specialist, ACT Destination Operations",
+   "location": "USA",
+   "team": "transportation-and-logistics",
+   "posted_date": "December 12, 2026",
+   "years": 1,
+   "link": "https://www.amazon.jobs/en/jobs/10627497/customs-brokerage-specialist-act-destination-operations",
+   "query": "data",
+   "first_seen": "2026-12-13T02:19:32+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10627498",
+   "title": "Customs Brokerage Specialist, ACT Destination Operations",
+   "location": "USA",
+   "team": "transportation-and-logistics",
+   "posted_date": "December 12, 2026",
+   "years": 1,
+   "link": "https://www.amazon.jobs/en/jobs/10627498/customs-brokerage-specialist-act-destination-operations",
+   "query": "data",
+   "first_seen": "2026-12-13T02:19:32+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10627488",
+   "title": "Sr. Researcher, Amazon MGM Studios",
+   "location": "Culver City, California, USA",
+   "team": "entertainment",
+   "posted_date": "December 12, 2026",
+   "years": null,
+   "link": "https://www.amazon.jobs/en/jobs/10627488/sr-researcher-amazon-mgm-studios",
+   "query": "data",
+   "first_seen": "2026-12-13T02:19:32+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10607407",
+   "title": "Software Development Engineer, Ads AI Core Infra",
+   "location": "Seattle, Washington, USA",
+   "team": "advertising",
+   "posted_date": "November 19, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10607407/software-development-engineer-ads-ai-core-infra",
+   "query": "AI engineer",
+   "first_seen": "2026-12-13T02:19:32+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10586228",
+   "title": "Frontend Engineer, AI Business Automation, Prime Video",
+   "location": "Seattle, Washington, USA",
+   "team": "entertainment",
+   "posted_date": "October 27, 2026",
+   "years": 2,
+   "link": "https://www.amazon.jobs/en/jobs/10586228/frontend-engineer-ai-business-automation-prime-video",
+   "query": "AI engineer",
+   "first_seen": "2026-12-13T02:19:32+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10609667",
+   "title": "Applied Scientist, Amazon Ads, CreativeX",
+   "location": "Seattle, Washington, USA",
+   "team": "advertising",
+   "posted_date": "November 19, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10609667/applied-scientist-amazon-ads-creativex",
+   "query": "applied scientist",
+   "first_seen": "2026-12-13T02:19:32+00:00",
+   "seeded": false
+  },
   {
    "id": "10627361",
    "title": "Engineering Operations Technician",
@@ -11926,78 +11998,6 @@
    "years": 3,
    "link": "https://www.amazon.jobs/en/jobs/10609769/operations-manager-amxl",
    "query": "data",
-   "first_seen": "2026-11-20T01:14:59+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10609631",
-   "title": "Software Development Engineer,  Leo NOC and Leo Incident Management",
-   "location": "Redmond, Washington, USA",
-   "team": "alexa-and-amazon-devices",
-   "posted_date": "November 19, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10609631/software-development-engineer-leo-noc-and-leo-incident-management",
-   "query": "data",
-   "first_seen": "2026-11-20T01:14:59+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10609846",
-   "title": "Data Center Technician Nights Shift ",
-   "location": "Floydada, Texas, USA",
-   "team": "aws",
-   "posted_date": "November 19, 2026",
-   "years": 1,
-   "link": "https://www.amazon.jobs/en/jobs/10609846/data-center-technician-nights-shift",
-   "query": "data",
-   "first_seen": "2026-11-20T01:14:59+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10609843",
-   "title": "Data Center Technician",
-   "location": "Floydada, Texas, USA",
-   "team": "aws",
-   "posted_date": "November 19, 2026",
-   "years": 2,
-   "link": "https://www.amazon.jobs/en/jobs/10609843/data-center-technician",
-   "query": "data",
-   "first_seen": "2026-11-20T01:14:59+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10609772",
-   "title": "Software Development Engineer, Creator Marketplace",
-   "location": "Culver City, California, USA",
-   "team": "subsidiaries",
-   "posted_date": "November 19, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10609772/software-development-engineer-creator-marketplace",
-   "query": "data",
-   "first_seen": "2026-11-20T01:14:59+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10609629",
-   "title": "Software Development Engineer, Amazon Leo, Amazon Leo Networking Software",
-   "location": "Redmond, Washington, USA",
-   "team": "alexa-and-amazon-devices",
-   "posted_date": "November 19, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10609629/software-development-engineer-amazon-leo-amazon-leo-networking-software",
-   "query": "data",
-   "first_seen": "2026-11-20T01:14:59+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10579730",
-   "title": "Data Engineer, Amazon Prime",
-   "location": "Seattle, Washington, USA",
-   "team": "retail",
-   "posted_date": "October 15, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10579730/data-engineer-amazon-prime",
-   "query": "data scientist",
    "first_seen": "2026-11-20T01:14:59+00:00",
    "seeded": false
   }
