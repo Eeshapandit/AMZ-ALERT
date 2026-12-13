@@ -855,20 +855,6 @@
 "sector": "retail"
 },
 {
-"id": "amz:10582037",
-"company": "Amazon",
-"title": "Forward Deployed Engineer, Forward Deployment Engineering",
-"role": "FDE",
-"location": "New York, New York, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10582037/forward-deployed-engineer-forward-deployment-engineering",
-"posted": "October 17, 2026",
-"first_seen": "2026-11-18T18:47:28+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "amz:10582036",
 "company": "Amazon",
 "title": "Forward Deployed Engineer, Forward Deployment Engineering",
@@ -2409,5 +2395,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-12T01:26:22+00:00"
+"updated": "2026-12-13T22:01:57+00:00"
 }
