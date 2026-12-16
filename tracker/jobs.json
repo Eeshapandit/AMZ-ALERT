@@ -1,6 +1,76 @@
 {
 "jobs": [
 {
+"id": "amz:10630858",
+"company": "Amazon",
+"title": "Data Engineer, Central InfraOps Analytics Team",
+"role": "Data Engineer",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10630858/data-engineer-central-infraops-analytics-team",
+"posted": "December 16, 2026",
+"first_seen": "2026-12-16T22:16:13+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10631052",
+"company": "Amazon",
+"title": "Data Engineer II, Data Engineer,Data Center Capacity Delivery",
+"role": "Data Engineer",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10631052/data-engineer-ii-data-engineer-data-center-capacity-delivery",
+"posted": "December 16, 2026",
+"first_seen": "2026-12-16T22:16:13+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10631051",
+"company": "Amazon",
+"title": "Business Intelligence Engineer, AMER Data Center Capacity Delivery",
+"role": "BI",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10631051/business-intelligence-engineer-amer-data-center-capacity-delivery",
+"posted": "December 16, 2026",
+"first_seen": "2026-12-16T22:16:13+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10631323",
+"company": "Amazon",
+"title": "Data Engineer II, AWS Security, AWS Compliance & Security Assurance DEA",
+"role": "Data Engineer",
+"location": "New York, New York, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10631323/data-engineer-ii-aws-security-aws-compliance-security-assurance-dea",
+"posted": "December 16, 2026",
+"first_seen": "2026-12-16T22:16:13+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10631461",
+"company": "Amazon",
+"title": "Data Engineer, Secure Third-Party Tools",
+"role": "Data Engineer",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10631461/data-engineer-secure-third-party-tools",
+"posted": "December 16, 2026",
+"first_seen": "2026-12-16T22:16:13+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
 "id": "amz:10630293",
 "company": "Amazon",
 "title": "Connectivity Cloud Hardware Engineer, AWS Data Center",
@@ -52,20 +122,6 @@
 "years": null,
 "link": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
 "posted": "2026-12-15T21:48:45.875+00:00",
-"first_seen": "2026-12-16T03:08:38+00:00",
-"seeded": false,
-"sector": ""
-},
-{
-"id": "gh:gitlab:8976711002",
-"company": "GitLab",
-"title": "Staff Forward Deployed Engineer ",
-"role": "FDE",
-"location": "Remote",
-"mode": "Remote",
-"years": null,
-"link": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002",
-"posted": "2026-12-15T17:39:37-05:00",
 "first_seen": "2026-12-16T03:08:38+00:00",
 "seeded": false,
 "sector": ""
@@ -153,20 +209,6 @@
 "first_seen": "2026-12-15T07:31:42+00:00",
 "seeded": false,
 "sector": ""
-},
-{
-"id": "amz:10626605",
-"company": "Amazon",
-"title": "Software Development Engineer, Data Center Life Cycle (DCLC)",
-"role": "Data / AI",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10626605/software-development-engineer-data-center-life-cycle-dclc",
-"posted": "December 11, 2026",
-"first_seen": "2026-12-12T01:26:22+00:00",
-"seeded": false,
-"sector": "retail"
 },
 {
 "id": "ab:tennr:4b19b1ec-a7ee-43ba-9882-f75bed884b62",
@@ -283,7 +325,7 @@
 {
 "id": "gh:attentive:4539048009",
 "company": "Attentive",
-"title": "Engineering Manager, Data Centralization and Storage  ",
+"title": "Engineering Manager, Data Platform ",
 "role": "Data / AI",
 "location": "New York, NY (Hybrid)",
 "mode": "Onsite/Hybrid",
@@ -808,34 +850,6 @@
 "years": 1,
 "link": "https://www.amazon.jobs/en/jobs/10610408/business-analyst-ii-amz10237573",
 "posted": "November 20, 2026",
-"first_seen": "2026-11-20T21:21:21+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
-"id": "amz:10610393",
-"company": "Amazon",
-"title": "Data Engineer II, Veritas, Security Tools Foundation",
-"role": "Data Engineer",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10610393/data-engineer-ii-veritas-security-tools-foundation",
-"posted": "November 20, 2026",
-"first_seen": "2026-11-20T21:21:21+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
-"id": "amz:10608031",
-"company": "Amazon",
-"title": "Business Intelligence Engineer II - AMZ10563803",
-"role": "BI",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 1,
-"link": "https://www.amazon.jobs/en/jobs/10608031/business-intelligence-engineer-ii-amz10563803",
-"posted": "November 18, 2026",
 "first_seen": "2026-11-20T21:21:21+00:00",
 "seeded": false,
 "sector": "retail"
@@ -1919,20 +1933,6 @@
 "sector": ""
 },
 {
-"id": "gh:andurilindustries:5090905007",
-"company": "Anduril Industries",
-"title": "Data Engineer, Infrastructure FinOps",
-"role": "Data Engineer",
-"location": "Costa Mesa, California, United States",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://boards.greenhouse.io/andurilindustries/jobs/5090905007?gh_jid=5090905007",
-"posted": "2026-04-02T11:25:11-04:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
 "id": "lv:palantir:5c7bb70c-83ea-43e7-8055-0c8f319f4333",
 "company": "palantir",
 "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
@@ -2353,5 +2353,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-16T14:22:21+00:00"
+"updated": "2026-12-16T22:16:13+00:00"
 }
