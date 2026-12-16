@@ -1,6 +1,76 @@
 {
 "jobs": [
 {
+"id": "amz:10630293",
+"company": "Amazon",
+"title": "Connectivity Cloud Hardware Engineer, AWS Data Center",
+"role": "Data / AI",
+"location": "Cupertino, California, USA",
+"mode": "Onsite/Hybrid",
+"years": 2,
+"link": "https://www.amazon.jobs/en/jobs/10630293/connectivity-cloud-hardware-engineer-aws-data-center",
+"posted": "December 15, 2026",
+"first_seen": "2026-12-16T03:08:38+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10630313",
+"company": "Amazon",
+"title": "Data Engineer II, AWS Product BI",
+"role": "Data Engineer",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10630313/data-engineer-ii-aws-product-bi",
+"posted": "December 15, 2026",
+"first_seen": "2026-12-16T03:08:38+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10630065",
+"company": "Amazon",
+"title": "Software Development Engineer II, Data Nexus",
+"role": "Data / AI",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10630065/software-development-engineer-ii-data-nexus",
+"posted": "December 15, 2026",
+"first_seen": "2026-12-16T03:08:38+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "ab:cohere:1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+"company": "cohere",
+"title": "Forward Deployed Engineer, Agentic Platform",
+"role": "FDE",
+"location": "San Francisco; United States",
+"mode": "Remote",
+"years": null,
+"link": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+"posted": "2026-12-15T21:48:45.875+00:00",
+"first_seen": "2026-12-16T03:08:38+00:00",
+"seeded": false,
+"sector": ""
+},
+{
+"id": "gh:gitlab:8976711002",
+"company": "GitLab",
+"title": "Staff Forward Deployed Engineer ",
+"role": "FDE",
+"location": "Remote",
+"mode": "Remote",
+"years": null,
+"link": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002",
+"posted": "2026-12-15T17:39:37-05:00",
+"first_seen": "2026-12-16T03:08:38+00:00",
+"seeded": false,
+"sector": ""
+},
+{
 "id": "amz:10629034",
 "company": "Amazon",
 "title": "Software Development Engineer II, Data Nexus",
@@ -771,20 +841,6 @@
 "sector": "retail"
 },
 {
-"id": "amz:10610630",
-"company": "Amazon",
-"title": "Data Engineer, Central InfraOps Analytics Team",
-"role": "Data Engineer",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 1,
-"link": "https://www.amazon.jobs/en/jobs/10610630/data-engineer-central-infraops-analytics-team",
-"posted": "November 20, 2026",
-"first_seen": "2026-11-20T21:21:21+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "amz:10608031",
 "company": "Amazon",
 "title": "Business Intelligence Engineer II - AMZ10563803",
@@ -1004,20 +1060,6 @@
 "years": 3,
 "link": "https://boards.greenhouse.io/andurilindustries/jobs/5286897007?gh_jid=5286897007",
 "posted": "2026-11-05T21:23:34-05:00",
-"first_seen": "2026-11-06T03:41:12+00:00",
-"seeded": false,
-"sector": ""
-},
-{
-"id": "gh:stripe:8354566",
-"company": "Stripe",
-"title": "AMER Data Analyst - Sales Strategy and Operations",
-"role": "Data Analyst",
-"location": "Chicago, US Remote, SF, NYC, Seattle",
-"mode": "Remote",
-"years": 3,
-"link": "https://stripe.com/jobs/search?gh_jid=8354566",
-"posted": "2026-11-05T19:45:33-05:00",
 "first_seen": "2026-11-06T03:41:12+00:00",
 "seeded": false,
 "sector": ""
@@ -2339,5 +2381,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-15T07:31:42+00:00"
+"updated": "2026-12-16T03:08:38+00:00"
 }
