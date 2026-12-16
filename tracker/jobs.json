@@ -575,20 +575,6 @@
 "sector": "retail"
 },
 {
-"id": "gh:databricks:8910846002",
-"company": "Databricks",
-"title": "Associate Forward Deployed Engineer",
-"role": "FDE",
-"location": "Mountain View, California; San Francisco, California",
-"mode": "Onsite/Hybrid",
-"years": 2,
-"link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910846002",
-"posted": "2026-10-23T11:19:31-04:00",
-"first_seen": "2026-11-28T01:27:06+00:00",
-"seeded": false,
-"sector": ""
-},
-{
 "id": "gh:intercom:8419409",
 "company": "Fin",
 "title": "Senior Director, Forward Deployed Engineering",
@@ -1159,20 +1145,6 @@
 "link": "https://boards.greenhouse.io/aloyoga/jobs/6235113004?gh_jid=6235113004",
 "posted": "2026-11-02T14:17:08-05:00",
 "first_seen": "2026-11-02T19:25:46+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
-"id": "amz:10592660",
-"company": "Amazon",
-"title": "Senior Financial Analyst, AWS Data Center Finance",
-"role": "Data / AI",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10592660/senior-financial-analyst-aws-data-center-finance",
-"posted": "October 29, 2026",
-"first_seen": "2026-10-29T21:13:22+00:00",
 "seeded": false,
 "sector": "retail"
 },
@@ -2381,5 +2353,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-16T03:08:38+00:00"
+"updated": "2026-12-16T14:22:21+00:00"
 }
