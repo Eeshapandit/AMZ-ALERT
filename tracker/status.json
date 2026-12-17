@@ -282,7 +282,7 @@
   },
   "greenhouse:datadog": {
    "matching": 3,
-   "open": 403
+   "open": 404
   },
   "greenhouse:discord": {
    "matching": 2,
@@ -306,7 +306,7 @@
   },
   "greenhouse:duolingo": {
    "matching": 0,
-   "open": 60
+   "open": 59
   },
   "greenhouse:elastic": {
    "matching": 0,
