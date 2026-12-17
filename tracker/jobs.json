@@ -1,6 +1,34 @@
 {
 "jobs": [
 {
+"id": "amz:10632128",
+"company": "Amazon",
+"title": "Data Engineer I, Veritas, Security Tools Foundation",
+"role": "Data Engineer",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 1,
+"link": "https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation",
+"posted": "December 17, 2026",
+"first_seen": "2026-12-17T19:56:00+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10628104",
+"company": "Amazon",
+"title": "Business Analyst II - AMZ27016.1",
+"role": "Analyst",
+"location": "Santa Monica, California, USA",
+"mode": "Onsite/Hybrid",
+"years": 1,
+"link": "https://www.amazon.jobs/en/jobs/10628104/business-analyst-ii-amz27016-1",
+"posted": "December 14, 2026",
+"first_seen": "2026-12-17T19:56:00+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
 "id": "amz:10630858",
 "company": "Amazon",
 "title": "Data Engineer, Central InfraOps Analytics Team",
@@ -51,20 +79,6 @@
 "mode": "Onsite/Hybrid",
 "years": 3,
 "link": "https://www.amazon.jobs/en/jobs/10631323/data-engineer-ii-aws-security-aws-compliance-security-assurance-dea",
-"posted": "December 16, 2026",
-"first_seen": "2026-12-16T22:16:13+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
-"id": "amz:10631461",
-"company": "Amazon",
-"title": "Data Engineer, Secure Third-Party Tools",
-"role": "Data Engineer",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10631461/data-engineer-secure-third-party-tools",
 "posted": "December 16, 2026",
 "first_seen": "2026-12-16T22:16:13+00:00",
 "seeded": false,
@@ -671,20 +685,6 @@
 "first_seen": "2026-11-25T23:15:56+00:00",
 "seeded": false,
 "sector": "retail"
-},
-{
-"id": "gh:doordashusa:8168866",
-"company": "DoorDash USA",
-"title": "Senior Security Data Engineer",
-"role": "Data Engineer",
-"location": "United States - Remote",
-"mode": "Remote",
-"years": null,
-"link": "https://job-boards.greenhouse.io/doordashusa/jobs/8168866",
-"posted": "2026-09-01T08:37:29-04:00",
-"first_seen": "2026-11-25T23:15:56+00:00",
-"seeded": false,
-"sector": ""
 },
 {
 "id": "gh:intercom:7111007",
@@ -1975,20 +1975,6 @@
 "sector": ""
 },
 {
-"id": "gh:scaleai:4673051005",
-"company": "Scale AI",
-"title": "Forward Deployed Product Manager, Enterprise",
-"role": "FDE",
-"location": "New York, NY",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://job-boards.greenhouse.io/scaleai/jobs/4673051005",
-"posted": "2026-03-13T13:46:38-04:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
 "id": "lv:palantir:ac0dc094-2480-43c2-8495-26ade227ff4f",
 "company": "palantir",
 "title": "Forward Deployed Software Engineer, Internship - France",
@@ -2353,5 +2339,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-16T22:16:13+00:00"
+"updated": "2026-12-17T19:56:00+00:00"
 }
