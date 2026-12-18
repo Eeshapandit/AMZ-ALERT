@@ -505,20 +505,6 @@
 "sector": ""
 },
 {
-"id": "gh:fivetran:8222366003",
-"company": "Fivetran ",
-"title": "Senior Staff Forward Deployed Engineer",
-"role": "FDE",
-"location": "Remote, California, United States, AMER",
-"mode": "Remote",
-"years": null,
-"link": "https://www.fivetran.com/careers/job?gh_jid=8222366003",
-"posted": "2026-12-03T10:08:54-05:00",
-"first_seen": "2026-12-03T17:33:57+00:00",
-"seeded": false,
-"sector": ""
-},
-{
 "id": "amz:10618439",
 "company": "Amazon",
 "title": "Software Development Engineer, Ads Data Manager",
@@ -2339,5 +2325,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-17T19:56:00+00:00"
+"updated": "2026-12-18T02:38:33+00:00"
 }
