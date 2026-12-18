@@ -198,7 +198,7 @@
   },
   "ashby:zapier": {
    "matching": 0,
-   "open": 2
+   "open": 1
   },
   "greenhouse:affirm": {
    "matching": 0,
@@ -366,7 +366,7 @@
   },
   "greenhouse:hellofresh": {
    "matching": 0,
-   "open": 343
+   "open": 344
   },
   "greenhouse:imc": {
    "matching": 0,
@@ -422,7 +422,7 @@
   },
   "greenhouse:mongodb": {
    "matching": 1,
-   "open": 450
+   "open": 451
   },
   "greenhouse:monzo": {
    "matching": 0,
@@ -542,7 +542,7 @@
   },
   "greenhouse:toast": {
    "matching": 0,
-   "open": 301
+   "open": 300
   },
   "greenhouse:togetherai": {
    "matching": 3,
