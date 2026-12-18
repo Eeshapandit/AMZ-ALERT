@@ -1,6 +1,20 @@
 {
 "jobs": [
 {
+"id": "amz:10632509",
+"company": "Amazon",
+"title": "Data Engineer II, Advertising & Marketing Performance Intelligence",
+"role": "Data Engineer",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10632509/data-engineer-ii-advertising-marketing-performance-intelligence",
+"posted": "December 18, 2026",
+"first_seen": "2026-12-18T23:33:28+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
 "id": "amz:10630339",
 "company": "Amazon",
 "title": "Business Intelligence Engineer II - AMZ27352.1",
@@ -813,20 +827,6 @@
 "sector": "retail"
 },
 {
-"id": "amz:10610408",
-"company": "Amazon",
-"title": "Business Analyst II - AMZ10237573",
-"role": "Analyst",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 1,
-"link": "https://www.amazon.jobs/en/jobs/10610408/business-analyst-ii-amz10237573",
-"posted": "November 20, 2026",
-"first_seen": "2026-11-20T21:21:21+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "ab:cursor:9f5d7596-501a-4934-9a25-daba53412e95",
 "company": "cursor",
 "title": "Regional Director, Forward Deployed Engineering - Financial Services",
@@ -1163,20 +1163,6 @@
 "sector": "retail"
 },
 {
-"id": "gh:attentive:4463318009",
-"company": "Attentive",
-"title": "Senior People Insights Analyst",
-"role": "Analyst",
-"location": "New York, NY (Hybrid)",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://job-boards.greenhouse.io/attentive/jobs/4463318009",
-"posted": "2026-10-23T19:24:06-04:00",
-"first_seen": "2026-10-28T14:39:35+00:00",
-"seeded": true,
-"sector": "retail"
-},
-{
 "id": "gh:attentive:4415182009",
 "company": "Attentive",
 "title": "Senior Director, Product Management (AI/ML)",
@@ -1214,20 +1200,6 @@
 "years": 3,
 "link": "https://www.amazon.jobs/en/jobs/10585967/forward-deployed-engineer-model-customization-and-optimization-aws-forward-deployed-engineering",
 "posted": "October 23, 2026",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": "retail"
-},
-{
-"id": "amz:10576372",
-"company": "Amazon",
-"title": "ICQA Data Analyst",
-"role": "Data Analyst",
-"location": "Hollister, California, USA",
-"mode": "Onsite/Hybrid",
-"years": 1,
-"link": "https://www.amazon.jobs/en/jobs/10576372/icqa-data-analyst",
-"posted": "October 12, 2026",
 "first_seen": "2026-10-28T14:15:32+00:00",
 "seeded": true,
 "sector": "retail"
@@ -2283,5 +2255,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-18T19:58:57+00:00"
+"updated": "2026-12-18T23:33:28+00:00"
 }
