@@ -1611,20 +1611,6 @@
 "sector": ""
 },
 {
-"id": "gh:anthropic:5424111008",
-"company": "Anthropic",
-"title": "Recruiting Analytics Data Engineer ",
-"role": "Data Engineer",
-"location": "San Francisco, CA | New York City, NY | Seattle, WA",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://job-boards.greenhouse.io/anthropic/jobs/5424111008",
-"posted": "2026-09-14T21:14:53-04:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
 "id": "gh:intercom:8185627",
 "company": "Fin",
 "title": "Senior Forward Deployed Data Scientist",
@@ -2325,5 +2311,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-18T02:38:33+00:00"
+"updated": "2026-12-18T08:49:30+00:00"
 }
