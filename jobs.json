@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-18T08:17:04+00:00",
+ "updated": "2026-12-18T15:08:23+00:00",
  "jobs": [
+  {
+   "id": "10633181",
+   "title": "Engineering Operation Technician, DCC Communities ",
+   "location": "Jeffersonville, Ohio, USA",
+   "team": "aws",
+   "posted_date": "December 18, 2026",
+   "years": 2,
+   "link": "https://www.amazon.jobs/en/jobs/10633181/engineering-operation-technician-dcc-communities",
+   "query": "data",
+   "first_seen": "2026-12-18T15:08:23+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10630899",
+   "title": "Senior Product Manager - Technical, AFX",
+   "location": "Santa Clara, California, USA",
+   "team": "aws",
+   "posted_date": "December 18, 2026",
+   "years": null,
+   "link": "https://www.amazon.jobs/en/jobs/10630899/senior-product-manager-technical-afx",
+   "query": "analytics",
+   "first_seen": "2026-12-18T15:08:23+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10628343",
+   "title": "Technical Account Manager, Strategic Industries (HCLS)",
+   "location": "San Diego, California, USA",
+   "team": "aws",
+   "posted_date": "December 18, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10628343/technical-account-manager-strategic-industries-hcls",
+   "query": "analytics",
+   "first_seen": "2026-12-18T15:08:23+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10600530",
+   "title": "Software Development Engineer, AIO Visualization and Reporting",
+   "location": "Seattle, Washington, USA",
+   "team": "aws",
+   "posted_date": "November  9, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10600530/software-development-engineer-aio-visualization-and-reporting",
+   "query": "AI engineer",
+   "first_seen": "2026-12-18T15:08:23+00:00",
+   "seeded": false
+  },
   {
    "id": "10632967",
    "title": "Senior International Tax Analyst, USOB Reporting and Compliance",
@@ -11950,54 +11998,6 @@
    "years": 3,
    "link": "https://www.amazon.jobs/en/jobs/10617503/senior-financial-analyst-aws-wwso-data-ai-gtm-finance",
    "query": "data analyst",
-   "first_seen": "2026-12-01T11:08:01+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10617254",
-   "title": "HR Business Partner, NACF",
-   "location": "Omaha, Nebraska, USA",
-   "team": "pxt",
-   "posted_date": "November 30, 2026",
-   "years": 2,
-   "link": "https://www.amazon.jobs/en/jobs/10617254/hr-business-partner-nacf",
-   "query": "analytics",
-   "first_seen": "2026-12-01T11:08:01+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10617341",
-   "title": "Program Manager I, Whole Foods Market E-Commerce",
-   "location": "Austin, Texas, USA",
-   "team": "worldwide-grocery-stores",
-   "posted_date": "November 30, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10617341/program-manager-i-whole-foods-market-e-commerce",
-   "query": "analytics",
-   "first_seen": "2026-12-01T11:08:01+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10617407",
-   "title": "Applied Scientist - Computational Modeling, OMHS SCS",
-   "location": "Boston, Massachusetts, USA",
-   "team": "fulfillment-technology-and-robotics",
-   "posted_date": "December  1, 2026",
-   "years": null,
-   "link": "https://www.amazon.jobs/en/jobs/10617407/applied-scientist-computational-modeling-omhs-scs",
-   "query": "machine learning",
-   "first_seen": "2026-12-01T11:08:01+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10617408",
-   "title": "Applied Scientist - Computational Modeling, OMHS SCS",
-   "location": "Boston, Massachusetts, USA",
-   "team": "fulfillment-technology-and-robotics",
-   "posted_date": "December  1, 2026",
-   "years": null,
-   "link": "https://www.amazon.jobs/en/jobs/10617408/applied-scientist-computational-modeling-omhs-scs",
-   "query": "machine learning",
    "first_seen": "2026-12-01T11:08:01+00:00",
    "seeded": false
   }
