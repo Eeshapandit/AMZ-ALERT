@@ -114,7 +114,7 @@
   },
   "ashby:openai": {
    "matching": 27,
-   "open": 908
+   "open": 907
   },
   "ashby:perplexity": {
    "matching": 0,
@@ -214,7 +214,7 @@
   },
   "greenhouse:aloyoga": {
    "matching": 5,
-   "open": 423
+   "open": 421
   },
   "greenhouse:andurilindustries": {
    "matching": 8,
@@ -366,7 +366,7 @@
   },
   "greenhouse:hellofresh": {
    "matching": 0,
-   "open": 340
+   "open": 341
   },
   "greenhouse:imc": {
    "matching": 0,
@@ -530,7 +530,7 @@
   },
   "greenhouse:stripe": {
    "matching": 4,
-   "open": 742
+   "open": 741
   },
   "greenhouse:sweetgreen": {
    "matching": 0,
@@ -570,7 +570,7 @@
   },
   "greenhouse:waymo": {
    "matching": 1,
-   "open": 314
+   "open": 313
   },
   "greenhouse:weee": {
    "matching": 0,
@@ -634,7 +634,7 @@
   },
   "lever:veeva": {
    "matching": 2,
-   "open": 873
+   "open": 872
   },
   "lever:whoop": {
    "matching": 0,
