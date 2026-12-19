@@ -114,7 +114,7 @@
   },
   "ashby:openai": {
    "matching": 27,
-   "open": 907
+   "open": 906
   },
   "ashby:perplexity": {
    "matching": 0,
@@ -410,7 +410,7 @@
   },
   "greenhouse:mercury": {
    "matching": 1,
-   "open": 61
+   "open": 60
   },
   "greenhouse:misfitsmarket": {
    "matching": 0,
@@ -494,7 +494,7 @@
   },
   "greenhouse:roblox": {
    "matching": 2,
-   "open": 258
+   "open": 256
   },
   "greenhouse:route": {
    "matching": 1,
@@ -502,7 +502,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 312
+   "open": 314
   },
   "greenhouse:scaleai": {
    "matching": 3,
@@ -570,7 +570,7 @@
   },
   "greenhouse:waymo": {
    "matching": 1,
-   "open": 313
+   "open": 312
   },
   "greenhouse:weee": {
    "matching": 0,
