@@ -1,6 +1,20 @@
 {
 "jobs": [
 {
+"id": "amz:10632749",
+"company": "Amazon",
+"title": "Data Engineer, WWASFT - FIRE Analytics",
+"role": "Data Engineer",
+"location": "Jersey City, New Jersey, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10632749/data-engineer-wwasft-fire-analytics",
+"posted": "December 19, 2026",
+"first_seen": "2026-12-19T02:37:51+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
 "id": "amz:10632509",
 "company": "Amazon",
 "title": "Data Engineer II, Advertising & Marketing Performance Intelligence",
@@ -617,20 +631,6 @@
 "sector": "retail"
 },
 {
-"id": "amz:10617133",
-"company": "Amazon",
-"title": "Software Development Engineer II, Intelligence Data Services, Amazon Leo ",
-"role": "Data / AI",
-"location": "Bellevue, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10617133/software-development-engineer-ii-intelligence-data-services-amazon-leo",
-"posted": "November 30, 2026",
-"first_seen": "2026-12-01T02:23:51+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "gh:intercom:8419409",
 "company": "Fin",
 "title": "Senior Director, Forward Deployed Engineering",
@@ -909,20 +909,6 @@
 "first_seen": "2026-11-18T18:47:28+00:00",
 "seeded": false,
 "sector": "retail"
-},
-{
-"id": "ab:benchling:c97e5668-29ee-4810-b7cc-35331ac123f5",
-"company": "benchling",
-"title": "Data Engineer",
-"role": "Data Engineer",
-"location": "San Francisco, CA (United States)",
-"mode": "Hybrid",
-"years": 3,
-"link": "https://jobs.ashbyhq.com/benchling/c97e5668-29ee-4810-b7cc-35331ac123f5",
-"posted": "2026-11-18T01:41:03.029+00:00",
-"first_seen": "2026-11-18T01:58:29+00:00",
-"seeded": false,
-"sector": ""
 },
 {
 "id": "ab:cursor:62dbe8b8-74d9-464e-b6f0-5370d79332bd",
@@ -2255,5 +2241,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-18T23:33:28+00:00"
+"updated": "2026-12-19T02:37:51+00:00"
 }
