@@ -9,7 +9,7 @@
  },
  "ok": {
   "amazon:amazon": {
-   "matching": 77,
+   "matching": 76,
    "open": 222
   },
   "ashby:abridge": {
@@ -42,7 +42,7 @@
   },
   "ashby:cohere": {
    "matching": 2,
-   "open": 134
+   "open": 135
   },
   "ashby:confluent": {
    "matching": 0,
@@ -62,11 +62,11 @@
   },
   "ashby:elevenlabs": {
    "matching": 1,
-   "open": 89
+   "open": 87
   },
   "ashby:harvey": {
    "matching": 2,
-   "open": 316
+   "open": 317
   },
   "ashby:hex": {
    "matching": 0,
@@ -150,7 +150,7 @@
   },
   "ashby:ramp": {
    "matching": 2,
-   "open": 179
+   "open": 183
   },
   "ashby:replit": {
    "matching": 0,
@@ -222,7 +222,7 @@
   },
   "greenhouse:anthropic": {
    "matching": 5,
-   "open": 727
+   "open": 726
   },
   "greenhouse:applovin": {
    "matching": 0,
@@ -266,7 +266,7 @@
   },
   "greenhouse:cloudflare": {
    "matching": 3,
-   "open": 563
+   "open": 561
   },
   "greenhouse:cockroachlabs": {
    "matching": 0,
@@ -278,7 +278,7 @@
   },
   "greenhouse:databricks": {
    "matching": 8,
-   "open": 746
+   "open": 745
   },
   "greenhouse:datadog": {
    "matching": 3,
@@ -294,7 +294,7 @@
   },
   "greenhouse:doordashusa": {
    "matching": 2,
-   "open": 388
+   "open": 389
   },
   "greenhouse:dropbox": {
    "matching": 0,
@@ -338,7 +338,7 @@
   },
   "greenhouse:gitlab": {
    "matching": 0,
-   "open": 227
+   "open": 228
   },
   "greenhouse:gleanwork": {
    "matching": 9,
@@ -354,7 +354,7 @@
   },
   "greenhouse:gusto": {
    "matching": 1,
-   "open": 83
+   "open": 82
   },
   "greenhouse:gymshark": {
    "matching": 0,
@@ -482,7 +482,7 @@
   },
   "greenhouse:reddit": {
    "matching": 2,
-   "open": 176
+   "open": 175
   },
   "greenhouse:reformation": {
    "matching": 0,
@@ -494,7 +494,7 @@
   },
   "greenhouse:roblox": {
    "matching": 2,
-   "open": 260
+   "open": 258
   },
   "greenhouse:route": {
    "matching": 1,
@@ -570,7 +570,7 @@
   },
   "greenhouse:waymo": {
    "matching": 1,
-   "open": 315
+   "open": 314
   },
   "greenhouse:weee": {
    "matching": 0,
@@ -646,7 +646,7 @@
   }
  },
  "summary": {
-  "candidates": 289,
+  "candidates": 288,
   "kept": 160,
   "sources_failed": 6,
   "sources_ok": 159
