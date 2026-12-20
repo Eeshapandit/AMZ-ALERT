@@ -785,20 +785,6 @@
 "sector": "retail"
 },
 {
-"id": "gh:togetherai:5302781007",
-"company": "Together AI",
-"title": "Forward Deployed Engineer, Applied AI",
-"role": "FDE",
-"location": "San Francisco",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://job-boards.greenhouse.io/togetherai/jobs/5302781007",
-"posted": "2026-11-23T12:35:18-05:00",
-"first_seen": "2026-11-24T01:15:33+00:00",
-"seeded": false,
-"sector": ""
-},
-{
 "id": "gh:datadog:8380309",
 "company": "Datadog",
 "title": "Manager 2, Forward Deployed Engineering - Implementation Services",
@@ -2241,5 +2227,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-19T02:37:51+00:00"
+"updated": "2026-12-20T22:54:40+00:00"
 }
