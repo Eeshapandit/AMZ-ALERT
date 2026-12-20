@@ -9,7 +9,7 @@
  },
  "ok": {
   "amazon:amazon": {
-   "matching": 76,
+   "matching": 78,
    "open": 222
   },
   "ashby:abridge": {
@@ -114,7 +114,7 @@
   },
   "ashby:openai": {
    "matching": 27,
-   "open": 906
+   "open": 904
   },
   "ashby:perplexity": {
    "matching": 0,
@@ -222,7 +222,7 @@
   },
   "greenhouse:anthropic": {
    "matching": 5,
-   "open": 727
+   "open": 725
   },
   "greenhouse:applovin": {
    "matching": 0,
@@ -582,7 +582,7 @@
   },
   "greenhouse:yotpo": {
    "matching": 0,
-   "open": 6
+   "open": 7
   },
   "greenhouse:zola": {
    "matching": 1,
@@ -646,7 +646,7 @@
   }
  },
  "summary": {
-  "candidates": 288,
+  "candidates": 290,
   "kept": 160,
   "sources_failed": 6,
   "sources_ok": 159
