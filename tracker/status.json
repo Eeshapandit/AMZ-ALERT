@@ -5,8 +5,7 @@
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:xai": "HTTPError: HTTP Error 404: Not Found",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
-  "lever:mistral": "HTTPError: HTTP Error 404: Not Found",
-  "lever:palantir": "TimeoutError: The read operation timed out"
+  "lever:mistral": "HTTPError: HTTP Error 404: Not Found"
  },
  "ok": {
   "amazon:amazon": {
@@ -207,7 +206,7 @@
   },
   "greenhouse:airbnb": {
    "matching": 0,
-   "open": 189
+   "open": 190
   },
   "greenhouse:airtable": {
    "matching": 0,
@@ -279,7 +278,7 @@
   },
   "greenhouse:databricks": {
    "matching": 8,
-   "open": 745
+   "open": 744
   },
   "greenhouse:datadog": {
    "matching": 3,
@@ -367,7 +366,7 @@
   },
   "greenhouse:hellofresh": {
    "matching": 0,
-   "open": 341
+   "open": 340
   },
   "greenhouse:imc": {
    "matching": 0,
@@ -559,7 +558,7 @@
   },
   "greenhouse:vercel": {
    "matching": 1,
-   "open": 82
+   "open": 81
   },
   "greenhouse:verkada": {
    "matching": 0,
@@ -591,7 +590,7 @@
   },
   "greenhouse:zscaler": {
    "matching": 0,
-   "open": 344
+   "open": 343
   },
   "lever:binance": {
    "matching": 0,
@@ -621,6 +620,10 @@
    "matching": 2,
    "open": 15
   },
+  "lever:palantir": {
+   "matching": 19,
+   "open": 315
+  },
   "lever:rover": {
    "matching": 0,
    "open": 12
@@ -643,9 +646,9 @@
   }
  },
  "summary": {
-  "candidates": 271,
+  "candidates": 290,
   "kept": 160,
-  "sources_failed": 7,
-  "sources_ok": 158
+  "sources_failed": 6,
+  "sources_ok": 159
  }
 }
