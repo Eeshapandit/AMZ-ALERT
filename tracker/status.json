@@ -157,8 +157,8 @@
    "open": 33
   },
   "ashby:rogo": {
-   "matching": 10,
-   "open": 100
+   "matching": 9,
+   "open": 99
   },
   "ashby:rothys": {
    "matching": 0,
@@ -254,7 +254,7 @@
   },
   "greenhouse:brex": {
    "matching": 0,
-   "open": 283
+   "open": 278
   },
   "greenhouse:carta": {
    "matching": 0,
@@ -446,7 +446,7 @@
   },
   "greenhouse:okta": {
    "matching": 1,
-   "open": 331
+   "open": 330
   },
   "greenhouse:optiver": {
    "matching": 0,
@@ -486,7 +486,7 @@
   },
   "greenhouse:reformation": {
    "matching": 0,
-   "open": 133
+   "open": 132
   },
   "greenhouse:robinhood": {
    "matching": 0,
@@ -502,7 +502,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 312
+   "open": 308
   },
   "greenhouse:scaleai": {
    "matching": 3,
@@ -530,7 +530,7 @@
   },
   "greenhouse:stripe": {
    "matching": 4,
-   "open": 741
+   "open": 740
   },
   "greenhouse:sweetgreen": {
    "matching": 0,
@@ -646,7 +646,7 @@
   }
  },
  "summary": {
-  "candidates": 290,
+  "candidates": 289,
   "kept": 160,
   "sources_failed": 6,
   "sources_ok": 159
