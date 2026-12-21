@@ -323,20 +323,6 @@
 "sector": "retail"
 },
 {
-"id": "amz:10625824",
-"company": "Amazon",
-"title": "Software Development Engineer II, Data Nexus",
-"role": "Data / AI",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10625824/software-development-engineer-ii-data-nexus",
-"posted": "December 10, 2026",
-"first_seen": "2026-12-11T08:01:43+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "gh:attentive:4544306009",
 "company": "Attentive",
 "title": "Lead Product Manager, Agentic Platform Data Products",
@@ -1429,20 +1415,6 @@
 "sector": ""
 },
 {
-"id": "gh:stripe:8194291",
-"company": "Stripe",
-"title": "Data Analyst, Intern",
-"role": "Data Analyst",
-"location": "New York, Seattle, South San Francisco HQ",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://stripe.com/jobs/search?gh_jid=8194291",
-"posted": "2026-10-01T11:05:29-04:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
 "id": "ab:materialize:b2fd4430-633f-41ec-a7a7-df1382bdcd04",
 "company": "materialize",
 "title": "Forward Deployed Engineer",
@@ -1788,20 +1760,6 @@
 "years": 3,
 "link": "https://jobs.ashbyhq.com/Rogo/d2142883-08fd-4ffe-a678-44381c0d1b87",
 "posted": "2026-06-22T23:31:25.581+00:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
-"id": "gh:stripe:7947546",
-"company": "Stripe",
-"title": "Engineering Manager, Forward Deployed (Privy)",
-"role": "FDE",
-"location": "NYC-Privy",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://stripe.com/jobs/search?gh_jid=7947546",
-"posted": "2026-05-20T18:31:58-04:00",
 "first_seen": "2026-10-28T14:15:32+00:00",
 "seeded": true,
 "sector": ""
@@ -2227,5 +2185,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-20T22:54:40+00:00"
+"updated": "2026-12-21T18:03:02+00:00"
 }
