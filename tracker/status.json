@@ -1,5 +1,6 @@
 {
  "errors": {
+  "amazon:amazon": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
   "ashby:cursor": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:abnormalsecurity": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
@@ -8,10 +9,6 @@
   "lever:mistral": "HTTPError: HTTP Error 404: Not Found"
  },
  "ok": {
-  "amazon:amazon": {
-   "matching": 78,
-   "open": 222
-  },
   "ashby:abridge": {
    "matching": 0,
    "open": 36
@@ -646,9 +643,9 @@
   }
  },
  "summary": {
-  "candidates": 288,
+  "candidates": 210,
   "kept": 159,
-  "sources_failed": 6,
-  "sources_ok": 159
+  "sources_failed": 7,
+  "sources_ok": 158
  }
 }
