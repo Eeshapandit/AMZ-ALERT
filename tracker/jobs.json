@@ -1,6 +1,34 @@
 {
 "jobs": [
 {
+"id": "amz:10613258",
+"company": "Amazon",
+"title": "Data Engineer II - AMZ10549866",
+"role": "Data Engineer",
+"location": "Hawthorne, California, USA",
+"mode": "Onsite/Hybrid",
+"years": 1,
+"link": "https://www.amazon.jobs/en/jobs/10613258/data-engineer-ii-amz10549866",
+"posted": "November 24, 2026",
+"first_seen": "2026-12-22T06:57:02+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "amz:10634917",
+"company": "Amazon",
+"title": "Software Development Engineer, Data Analytics Integration AI and Platform Excellence",
+"role": "Analyst",
+"location": "New York, New York, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence",
+"posted": "December 22, 2026",
+"first_seen": "2026-12-22T06:57:02+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
 "id": "amz:10633944",
 "company": "Amazon",
 "title": "Senior Product Manager - Technical, AWS Forward Deployed Engineering, AWS Forward Deployed Engineering",
@@ -2171,5 +2199,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-22T00:25:53+00:00"
+"updated": "2026-12-22T06:57:02+00:00"
 }
