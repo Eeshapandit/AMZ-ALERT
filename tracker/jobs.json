@@ -1,6 +1,34 @@
 {
 "jobs": [
 {
+"id": "amz:10633944",
+"company": "Amazon",
+"title": "Senior Product Manager - Technical, AWS Forward Deployed Engineering, AWS Forward Deployed Engineering",
+"role": "FDE",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10633944/senior-product-manager-technical-aws-forward-deployed-engineering-aws-forward-deployed-engineering",
+"posted": "December 21, 2026",
+"first_seen": "2026-12-22T00:25:53+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
+"id": "gh:andurilindustries:5180410007",
+"company": "Anduril Industries",
+"title": "Senior Data Engineer",
+"role": "Data Engineer",
+"location": "Costa Mesa, California, United States",
+"mode": "Onsite/Hybrid",
+"years": null,
+"link": "https://boards.greenhouse.io/andurilindustries/jobs/5180410007?gh_jid=5180410007",
+"posted": "2026-07-06T12:54:10-04:00",
+"first_seen": "2026-12-22T00:25:53+00:00",
+"seeded": false,
+"sector": ""
+},
+{
 "id": "amz:10632749",
 "company": "Amazon",
 "title": "Data Engineer, WWASFT - FIRE Analytics",
@@ -743,34 +771,6 @@
 "sector": "retail"
 },
 {
-"id": "amz:10613258",
-"company": "Amazon",
-"title": "Data Engineer II - AMZ10549866",
-"role": "Data Engineer",
-"location": "Hawthorne, California, USA",
-"mode": "Onsite/Hybrid",
-"years": 1,
-"link": "https://www.amazon.jobs/en/jobs/10613258/data-engineer-ii-amz10549866",
-"posted": "November 24, 2026",
-"first_seen": "2026-11-24T21:09:59+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
-"id": "amz:10612171",
-"company": "Amazon",
-"title": "Data Engineer III - AMZ10486127",
-"role": "Data Engineer",
-"location": "San Francisco, California, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10612171/data-engineer-iii-amz10486127",
-"posted": "November 23, 2026",
-"first_seen": "2026-11-24T01:15:33+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "gh:datadog:8380309",
 "company": "Datadog",
 "title": "Manager 2, Forward Deployed Engineering - Implementation Services",
@@ -1104,20 +1104,6 @@
 "posted": "October  6, 2026",
 "first_seen": "2026-10-28T14:39:35+00:00",
 "seeded": false,
-"sector": "retail"
-},
-{
-"id": "gh:klaviyo:8044834003",
-"company": "Klaviyo",
-"title": "Senior Lead AI Engineer - G&A Systems",
-"role": "Data / AI",
-"location": "San Francisco, CA",
-"mode": "Onsite/Hybrid",
-"years": 2,
-"link": "https://www.klaviyo.com/careers/jobs/8044834003?gh_jid=8044834003",
-"posted": "2026-10-26T13:33:48-04:00",
-"first_seen": "2026-10-28T14:39:35+00:00",
-"seeded": true,
 "sector": "retail"
 },
 {
@@ -2185,5 +2171,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-21T18:03:02+00:00"
+"updated": "2026-12-22T00:25:53+00:00"
 }
