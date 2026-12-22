@@ -1,18 +1,32 @@
 {
 "jobs": [
 {
-"id": "amz:10613258",
+"id": "amz:10627216",
 "company": "Amazon",
-"title": "Data Engineer II - AMZ10549866",
-"role": "Data Engineer",
-"location": "Hawthorne, California, USA",
+"title": "Technical Business Analyst, Data Center Supply Solutions (DCSS), AMER Data Center Supply Solutions",
+"role": "Analyst",
+"location": "Seattle, Washington, USA",
 "mode": "Onsite/Hybrid",
-"years": 1,
-"link": "https://www.amazon.jobs/en/jobs/10613258/data-engineer-ii-amz10549866",
-"posted": "November 24, 2026",
-"first_seen": "2026-12-22T06:57:02+00:00",
+"years": 2,
+"link": "https://www.amazon.jobs/en/jobs/10627216/technical-business-analyst-data-center-supply-solutions-dcss-amer-data-center-supply-solutions",
+"posted": "December 22, 2026",
+"first_seen": "2026-12-22T20:41:16+00:00",
 "seeded": false,
 "sector": "retail"
+},
+{
+"id": "gh:doordashusa:8168866",
+"company": "DoorDash USA",
+"title": "Senior Security Data Engineer",
+"role": "Data Engineer",
+"location": "United States - Remote",
+"mode": "Remote",
+"years": null,
+"link": "https://job-boards.greenhouse.io/doordashusa/jobs/8168866",
+"posted": "2026-09-01T08:37:29-04:00",
+"first_seen": "2026-12-22T20:41:16+00:00",
+"seeded": false,
+"sector": ""
 },
 {
 "id": "amz:10634917",
@@ -349,34 +363,6 @@
 "first_seen": "2026-12-12T01:26:22+00:00",
 "seeded": false,
 "sector": ""
-},
-{
-"id": "amz:10625825",
-"company": "Amazon",
-"title": "Software Development Engineer II, Data Nexus",
-"role": "Data / AI",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10625825/software-development-engineer-ii-data-nexus",
-"posted": "December 10, 2026",
-"first_seen": "2026-12-11T08:01:43+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
-"id": "amz:10625830",
-"company": "Amazon",
-"title": "Software Development Engineer II, Data Nexus",
-"role": "Data / AI",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10625830/software-development-engineer-ii-data-nexus",
-"posted": "December 10, 2026",
-"first_seen": "2026-12-11T08:01:43+00:00",
-"seeded": false,
-"sector": "retail"
 },
 {
 "id": "gh:attentive:4544306009",
@@ -2199,5 +2185,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-22T06:57:02+00:00"
+"updated": "2026-12-22T20:41:16+00:00"
 }
