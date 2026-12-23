@@ -1,6 +1,34 @@
 {
 "jobs": [
 {
+"id": "gh:stripe:8506653",
+"company": "Stripe",
+"title": "Forward-Deployed AI Accelerator (FDA)",
+"role": "FDE",
+"location": "Seattle, San Francisco, Remote",
+"mode": "Remote",
+"years": null,
+"link": "https://stripe.com/jobs/search?gh_jid=8506653",
+"posted": "2026-12-22T17:46:23-05:00",
+"first_seen": "2026-12-23T00:47:23+00:00",
+"seeded": false,
+"sector": ""
+},
+{
+"id": "gh:anthropic:5517985008",
+"company": "Anthropic",
+"title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
+"role": "FDE",
+"location": "New York City, NY; San Francisco, CA; Seattle, WA",
+"mode": "Onsite/Hybrid",
+"years": null,
+"link": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
+"posted": "2026-12-22T16:29:53-05:00",
+"first_seen": "2026-12-23T00:47:23+00:00",
+"seeded": false,
+"sector": ""
+},
+{
 "id": "amz:10627216",
 "company": "Amazon",
 "title": "Technical Business Analyst, Data Center Supply Solutions (DCSS), AMER Data Center Supply Solutions",
@@ -1261,20 +1289,6 @@
 "sector": ""
 },
 {
-"id": "gh:pinterest:8162539",
-"company": "Pinterest",
-"title": "Staff Software Engineer, Infrastructure Data Engineering   ",
-"role": "Data Engineer",
-"location": "New York, NY, US; Remote, US",
-"mode": "Remote",
-"years": null,
-"link": "https://www.pinterestcareers.com/jobs/?gh_jid=8162539",
-"posted": "2026-10-19T14:20:35-04:00",
-"first_seen": "2026-10-28T14:15:32+00:00",
-"seeded": true,
-"sector": ""
-},
-{
 "id": "ab:supabase:73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
 "company": "supabase",
 "title": "FinOps Data Engineer ",
@@ -2185,5 +2199,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-22T20:41:16+00:00"
+"updated": "2026-12-23T00:47:23+00:00"
 }
