@@ -39,7 +39,7 @@
   },
   "ashby:cognition": {
    "matching": 4,
-   "open": 186
+   "open": 188
   },
   "ashby:cohere": {
    "matching": 2,
@@ -283,7 +283,7 @@
   },
   "greenhouse:discord": {
    "matching": 2,
-   "open": 25
+   "open": 26
   },
   "greenhouse:dollarshaveclub": {
    "matching": 0,
