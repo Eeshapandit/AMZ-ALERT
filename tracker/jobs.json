@@ -1,6 +1,20 @@
 {
 "jobs": [
 {
+"id": "gh:databricks:8975456002",
+"company": "Databricks",
+"title": "AI FDE (Forward Deployed Engineer), Master\u2019s/PhD New Grad (2027)",
+"role": "FDE",
+"location": "New York City, New York; San Francisco, California",
+"mode": "Onsite/Hybrid",
+"years": null,
+"link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+"posted": "2026-12-23T13:42:43-05:00",
+"first_seen": "2026-12-23T20:04:53+00:00",
+"seeded": false,
+"sector": ""
+},
+{
 "id": "gh:intercom:8511095",
 "company": "Fin",
 "title": "Staff Forward Deployed Engineer",
@@ -83,20 +97,6 @@
 "first_seen": "2026-12-22T20:41:16+00:00",
 "seeded": false,
 "sector": "retail"
-},
-{
-"id": "gh:doordashusa:8168866",
-"company": "DoorDash USA",
-"title": "Senior Security Data Engineer",
-"role": "Data Engineer",
-"location": "United States - Remote",
-"mode": "Remote",
-"years": null,
-"link": "https://job-boards.greenhouse.io/doordashusa/jobs/8168866",
-"posted": "2026-09-01T08:37:29-04:00",
-"first_seen": "2026-12-22T20:41:16+00:00",
-"seeded": false,
-"sector": ""
 },
 {
 "id": "amz:10634917",
@@ -2103,7 +2103,7 @@
 {
 "id": "ab:baseten:84c1801c-1a65-49fb-aaaa-beeafd530e7e",
 "company": "baseten",
-"title": "Forward Deployed Engineer",
+"title": "Software Engineer - Forward Deployed Engineering",
 "role": "FDE",
 "location": "San Francisco; Remote; Toronto; New York; Montreal; Seattle (United States)",
 "mode": "Hybrid",
@@ -2241,5 +2241,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-23T14:23:22+00:00"
+"updated": "2026-12-23T20:04:53+00:00"
 }

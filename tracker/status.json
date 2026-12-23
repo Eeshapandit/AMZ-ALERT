@@ -6,12 +6,14 @@
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:xai": "HTTPError: HTTP Error 404: Not Found",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
-  "lever:mistral": "HTTPError: HTTP Error 404: Not Found"
+  "lever:lyrahealth": "TimeoutError: The read operation timed out",
+  "lever:mistral": "HTTPError: HTTP Error 404: Not Found",
+  "lever:palantir": "TimeoutError: The read operation timed out"
  },
  "ok": {
   "amazon:amazon": {
-   "matching": 76,
-   "open": 225
+   "matching": 75,
+   "open": 223
   },
   "ashby:abridge": {
    "matching": 0,
@@ -31,11 +33,11 @@
   },
   "ashby:baseten": {
    "matching": 5,
-   "open": 115
+   "open": 116
   },
   "ashby:benchling": {
    "matching": 0,
-   "open": 57
+   "open": 56
   },
   "ashby:cognition": {
    "matching": 4,
@@ -43,7 +45,7 @@
   },
   "ashby:cohere": {
    "matching": 2,
-   "open": 137
+   "open": 140
   },
   "ashby:confluent": {
    "matching": 0,
@@ -63,11 +65,11 @@
   },
   "ashby:harvey": {
    "matching": 2,
-   "open": 324
+   "open": 323
   },
   "ashby:hex": {
    "matching": 0,
-   "open": 40
+   "open": 41
   },
   "ashby:hightouch": {
    "matching": 0,
@@ -75,7 +77,7 @@
   },
   "ashby:langchain": {
    "matching": 0,
-   "open": 100
+   "open": 99
   },
   "ashby:lightdash": {
    "matching": 0,
@@ -83,7 +85,7 @@
   },
   "ashby:linear": {
    "matching": 0,
-   "open": 33
+   "open": 30
   },
   "ashby:materialize": {
    "matching": 1,
@@ -91,7 +93,7 @@
   },
   "ashby:modal": {
    "matching": 2,
-   "open": 71
+   "open": 72
   },
   "ashby:motherduck": {
    "matching": 0,
@@ -107,15 +109,15 @@
   },
   "ashby:omni": {
    "matching": 0,
-   "open": 26
+   "open": 27
   },
   "ashby:openai": {
    "matching": 27,
-   "open": 891
+   "open": 888
   },
   "ashby:perplexity": {
    "matching": 0,
-   "open": 148
+   "open": 150
   },
   "ashby:physicalintelligence": {
    "matching": 1,
@@ -127,11 +129,11 @@
   },
   "ashby:pinecone": {
    "matching": 0,
-   "open": 8
+   "open": 10
   },
   "ashby:plaid": {
    "matching": 2,
-   "open": 127
+   "open": 126
   },
   "ashby:poshmark": {
    "matching": 2,
@@ -147,7 +149,7 @@
   },
   "ashby:ramp": {
    "matching": 2,
-   "open": 180
+   "open": 178
   },
   "ashby:replit": {
    "matching": 0,
@@ -159,7 +161,7 @@
   },
   "ashby:rothys": {
    "matching": 0,
-   "open": 49
+   "open": 45
   },
   "ashby:sierra": {
    "matching": 0,
@@ -175,15 +177,15 @@
   },
   "ashby:tennr": {
    "matching": 6,
-   "open": 28
+   "open": 29
   },
   "ashby:vanta": {
    "matching": 0,
-   "open": 38
+   "open": 39
   },
   "ashby:watershed": {
    "matching": 0,
-   "open": 41
+   "open": 39
   },
   "ashby:weaviate": {
    "matching": 0,
@@ -191,7 +193,7 @@
   },
   "ashby:writer": {
    "matching": 0,
-   "open": 45
+   "open": 44
   },
   "ashby:zapier": {
    "matching": 0,
@@ -199,7 +201,7 @@
   },
   "greenhouse:affirm": {
    "matching": 0,
-   "open": 206
+   "open": 203
   },
   "greenhouse:airbnb": {
    "matching": 1,
@@ -211,15 +213,15 @@
   },
   "greenhouse:aloyoga": {
    "matching": 4,
-   "open": 415
+   "open": 417
   },
   "greenhouse:andurilindustries": {
    "matching": 9,
-   "open": 2650
+   "open": 2648
   },
   "greenhouse:anthropic": {
    "matching": 6,
-   "open": 737
+   "open": 735
   },
   "greenhouse:applovin": {
    "matching": 0,
@@ -227,7 +229,7 @@
   },
   "greenhouse:asana": {
    "matching": 0,
-   "open": 113
+   "open": 114
   },
   "greenhouse:attentive": {
    "matching": 9,
@@ -243,11 +245,11 @@
   },
   "greenhouse:block": {
    "matching": 3,
-   "open": 176
+   "open": 175
   },
   "greenhouse:bombas": {
    "matching": 0,
-   "open": 7
+   "open": 8
   },
   "greenhouse:brex": {
    "matching": 0,
@@ -263,7 +265,7 @@
   },
   "greenhouse:cloudflare": {
    "matching": 4,
-   "open": 546
+   "open": 544
   },
   "greenhouse:cockroachlabs": {
    "matching": 0,
@@ -271,15 +273,15 @@
   },
   "greenhouse:coinbase": {
    "matching": 5,
-   "open": 219
+   "open": 218
   },
   "greenhouse:databricks": {
-   "matching": 8,
-   "open": 729
+   "matching": 9,
+   "open": 725
   },
   "greenhouse:datadog": {
    "matching": 3,
-   "open": 384
+   "open": 380
   },
   "greenhouse:discord": {
    "matching": 2,
@@ -290,12 +292,12 @@
    "open": 7
   },
   "greenhouse:doordashusa": {
-   "matching": 3,
+   "matching": 2,
    "open": 393
   },
   "greenhouse:dropbox": {
    "matching": 0,
-   "open": 80
+   "open": 82
   },
   "greenhouse:drweng": {
    "matching": 2,
@@ -307,7 +309,7 @@
   },
   "greenhouse:elastic": {
    "matching": 0,
-   "open": 319
+   "open": 317
   },
   "greenhouse:everlane": {
    "matching": 0,
@@ -323,7 +325,7 @@
   },
   "greenhouse:fivetran": {
    "matching": 0,
-   "open": 174
+   "open": 173
   },
   "greenhouse:flatironhealth": {
    "matching": 0,
@@ -331,15 +333,15 @@
   },
   "greenhouse:flexport": {
    "matching": 0,
-   "open": 229
+   "open": 230
   },
   "greenhouse:gitlab": {
    "matching": 0,
-   "open": 232
+   "open": 239
   },
   "greenhouse:gleanwork": {
    "matching": 9,
-   "open": 113
+   "open": 110
   },
   "greenhouse:glossier": {
    "matching": 0,
@@ -347,11 +349,11 @@
   },
   "greenhouse:goatgroup": {
    "matching": 0,
-   "open": 10
+   "open": 9
   },
   "greenhouse:gusto": {
    "matching": 1,
-   "open": 83
+   "open": 82
   },
   "greenhouse:gymshark": {
    "matching": 0,
@@ -359,7 +361,7 @@
   },
   "greenhouse:harrys": {
    "matching": 0,
-   "open": 12
+   "open": 11
   },
   "greenhouse:hellofresh": {
    "matching": 0,
@@ -371,19 +373,19 @@
   },
   "greenhouse:instacart": {
    "matching": 0,
-   "open": 65
+   "open": 66
   },
   "greenhouse:intercom": {
    "matching": 9,
-   "open": 163
+   "open": 164
   },
   "greenhouse:janestreet": {
    "matching": 2,
-   "open": 214
+   "open": 213
   },
   "greenhouse:justworks": {
    "matching": 0,
-   "open": 92
+   "open": 90
   },
   "greenhouse:khanacademy": {
    "matching": 0,
@@ -391,7 +393,7 @@
   },
   "greenhouse:klaviyo": {
    "matching": 2,
-   "open": 111
+   "open": 114
   },
   "greenhouse:launchdarkly": {
    "matching": 0,
@@ -399,7 +401,7 @@
   },
   "greenhouse:lyft": {
    "matching": 0,
-   "open": 153
+   "open": 156
   },
   "greenhouse:mercari": {
    "matching": 0,
@@ -407,7 +409,7 @@
   },
   "greenhouse:mercury": {
    "matching": 0,
-   "open": 56
+   "open": 55
   },
   "greenhouse:misfitsmarket": {
    "matching": 0,
@@ -415,23 +417,23 @@
   },
   "greenhouse:mixpanel": {
    "matching": 0,
-   "open": 37
+   "open": 43
   },
   "greenhouse:mongodb": {
    "matching": 1,
-   "open": 450
+   "open": 444
   },
   "greenhouse:monzo": {
    "matching": 0,
-   "open": 64
+   "open": 63
   },
   "greenhouse:narvar": {
    "matching": 0,
-   "open": 5
+   "open": 7
   },
   "greenhouse:newrelic": {
    "matching": 0,
-   "open": 37
+   "open": 39
   },
   "greenhouse:nextdoor": {
    "matching": 0,
@@ -439,11 +441,11 @@
   },
   "greenhouse:nuro": {
    "matching": 0,
-   "open": 97
+   "open": 99
   },
   "greenhouse:okta": {
    "matching": 0,
-   "open": 326
+   "open": 327
   },
   "greenhouse:optiver": {
    "matching": 0,
@@ -459,15 +461,15 @@
   },
   "greenhouse:parachutehome": {
    "matching": 0,
-   "open": 7
+   "open": 9
   },
   "greenhouse:peloton": {
    "matching": 0,
-   "open": 54
+   "open": 56
   },
   "greenhouse:pinterest": {
    "matching": 1,
-   "open": 124
+   "open": 130
   },
   "greenhouse:point72": {
    "matching": 4,
@@ -487,7 +489,7 @@
   },
   "greenhouse:robinhood": {
    "matching": 0,
-   "open": 219
+   "open": 217
   },
   "greenhouse:roblox": {
    "matching": 2,
@@ -499,11 +501,11 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 309
+   "open": 308
   },
   "greenhouse:scaleai": {
    "matching": 3,
-   "open": 151
+   "open": 148
   },
   "greenhouse:seatgeek": {
    "matching": 2,
@@ -511,15 +513,15 @@
   },
   "greenhouse:sofi": {
    "matching": 0,
-   "open": 73
+   "open": 72
   },
   "greenhouse:squarespace": {
    "matching": 0,
-   "open": 27
+   "open": 28
   },
   "greenhouse:stitchfix": {
    "matching": 2,
-   "open": 10
+   "open": 9
   },
   "greenhouse:stockx": {
    "matching": 0,
@@ -527,19 +529,19 @@
   },
   "greenhouse:stripe": {
    "matching": 3,
-   "open": 727
+   "open": 726
   },
   "greenhouse:sweetgreen": {
    "matching": 0,
-   "open": 61
+   "open": 60
   },
   "greenhouse:thrivemarket": {
    "matching": 1,
-   "open": 18
+   "open": 20
   },
   "greenhouse:toast": {
    "matching": 0,
-   "open": 310
+   "open": 312
   },
   "greenhouse:togetherai": {
    "matching": 2,
@@ -559,7 +561,7 @@
   },
   "greenhouse:verkada": {
    "matching": 0,
-   "open": 362
+   "open": 364
   },
   "greenhouse:vuori": {
    "matching": 0,
@@ -567,7 +569,7 @@
   },
   "greenhouse:waymo": {
    "matching": 1,
-   "open": 309
+   "open": 306
   },
   "greenhouse:weee": {
    "matching": 0,
@@ -587,7 +589,7 @@
   },
   "greenhouse:zscaler": {
    "matching": 0,
-   "open": 328
+   "open": 320
   },
   "lever:binance": {
    "matching": 0,
@@ -595,15 +597,11 @@
   },
   "lever:gopuff": {
    "matching": 0,
-   "open": 757
+   "open": 759
   },
   "lever:jumpcloud": {
    "matching": 0,
    "open": 29
-  },
-  "lever:lyrahealth": {
-   "matching": 0,
-   "open": 422
   },
   "lever:matchgroup": {
    "matching": 0,
@@ -617,10 +615,6 @@
    "matching": 2,
    "open": 14
   },
-  "lever:palantir": {
-   "matching": 19,
-   "open": 315
-  },
   "lever:rover": {
    "matching": 0,
    "open": 12
@@ -631,7 +625,7 @@
   },
   "lever:veeva": {
    "matching": 2,
-   "open": 859
+   "open": 869
   },
   "lever:whoop": {
    "matching": 0,
@@ -639,13 +633,13 @@
   },
   "lever:zoox": {
    "matching": 1,
-   "open": 282
+   "open": 284
   }
  },
  "summary": {
-  "candidates": 286,
+  "candidates": 266,
   "kept": 160,
-  "sources_failed": 7,
-  "sources_ok": 158
+  "sources_failed": 9,
+  "sources_ok": 156
  }
 }
