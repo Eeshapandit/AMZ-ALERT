@@ -10,7 +10,7 @@
  },
  "ok": {
   "amazon:amazon": {
-   "matching": 75,
+   "matching": 74,
    "open": 223
   },
   "ashby:abridge": {
@@ -263,7 +263,7 @@
   },
   "greenhouse:cloudflare": {
    "matching": 4,
-   "open": 543
+   "open": 542
   },
   "greenhouse:cockroachlabs": {
    "matching": 0,
@@ -643,8 +643,8 @@
   }
  },
  "summary": {
-  "candidates": 285,
-  "kept": 161,
+  "candidates": 284,
+  "kept": 160,
   "sources_failed": 7,
   "sources_ok": 158
  }

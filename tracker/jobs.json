@@ -547,20 +547,6 @@
 "sector": ""
 },
 {
-"id": "amz:10621166",
-"company": "Amazon",
-"title": "Data Engineer II",
-"role": "Data Engineer",
-"location": "Bellevue, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10621166/data-engineer-ii",
-"posted": "December  4, 2026",
-"first_seen": "2026-12-04T18:09:47+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "ab:baseten:114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
 "company": "baseten",
 "title": "Engineering Manager, Forward Deployed Engineering (LLM)",
@@ -2255,5 +2241,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-24T00:13:59+00:00"
+"updated": "2026-12-24T00:18:06+00:00"
 }
