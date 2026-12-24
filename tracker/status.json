@@ -5,13 +5,12 @@
   "greenhouse:abnormalsecurity": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:xai": "HTTPError: HTTP Error 404: Not Found",
-  "lever:gopuff": "TimeoutError: The read operation timed out",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
   "lever:mistral": "HTTPError: HTTP Error 404: Not Found"
  },
  "ok": {
   "amazon:amazon": {
-   "matching": 74,
+   "matching": 75,
    "open": 223
   },
   "ashby:abridge": {
@@ -32,7 +31,7 @@
   },
   "ashby:baseten": {
    "matching": 5,
-   "open": 118
+   "open": 117
   },
   "ashby:benchling": {
    "matching": 0,
@@ -44,7 +43,7 @@
   },
   "ashby:cohere": {
    "matching": 2,
-   "open": 139
+   "open": 141
   },
   "ashby:confluent": {
    "matching": 0,
@@ -52,7 +51,7 @@
   },
   "ashby:decagon": {
    "matching": 0,
-   "open": 86
+   "open": 87
   },
   "ashby:distyl": {
    "matching": 0,
@@ -60,7 +59,7 @@
   },
   "ashby:elevenlabs": {
    "matching": 1,
-   "open": 70
+   "open": 69
   },
   "ashby:harvey": {
    "matching": 2,
@@ -112,7 +111,7 @@
   },
   "ashby:openai": {
    "matching": 27,
-   "open": 885
+   "open": 877
   },
   "ashby:perplexity": {
    "matching": 0,
@@ -200,7 +199,7 @@
   },
   "greenhouse:affirm": {
    "matching": 0,
-   "open": 203
+   "open": 202
   },
   "greenhouse:airbnb": {
    "matching": 1,
@@ -240,7 +239,7 @@
   },
   "greenhouse:betterment": {
    "matching": 0,
-   "open": 15
+   "open": 14
   },
   "greenhouse:block": {
    "matching": 3,
@@ -252,11 +251,11 @@
   },
   "greenhouse:brex": {
    "matching": 0,
-   "open": 278
+   "open": 282
   },
   "greenhouse:carta": {
    "matching": 0,
-   "open": 61
+   "open": 60
   },
   "greenhouse:chime": {
    "matching": 2,
@@ -264,7 +263,7 @@
   },
   "greenhouse:cloudflare": {
    "matching": 4,
-   "open": 544
+   "open": 543
   },
   "greenhouse:cockroachlabs": {
    "matching": 0,
@@ -272,15 +271,15 @@
   },
   "greenhouse:coinbase": {
    "matching": 5,
-   "open": 215
+   "open": 214
   },
   "greenhouse:databricks": {
    "matching": 9,
-   "open": 722
+   "open": 720
   },
   "greenhouse:datadog": {
    "matching": 3,
-   "open": 378
+   "open": 375
   },
   "greenhouse:discord": {
    "matching": 2,
@@ -332,11 +331,11 @@
   },
   "greenhouse:flexport": {
    "matching": 0,
-   "open": 230
+   "open": 231
   },
   "greenhouse:gitlab": {
    "matching": 0,
-   "open": 243
+   "open": 246
   },
   "greenhouse:gleanwork": {
    "matching": 9,
@@ -344,7 +343,7 @@
   },
   "greenhouse:glossier": {
    "matching": 0,
-   "open": 9
+   "open": 10
   },
   "greenhouse:goatgroup": {
    "matching": 0,
@@ -376,7 +375,7 @@
   },
   "greenhouse:intercom": {
    "matching": 9,
-   "open": 166
+   "open": 168
   },
   "greenhouse:janestreet": {
    "matching": 2,
@@ -420,7 +419,7 @@
   },
   "greenhouse:mongodb": {
    "matching": 1,
-   "open": 444
+   "open": 441
   },
   "greenhouse:monzo": {
    "matching": 0,
@@ -444,7 +443,7 @@
   },
   "greenhouse:okta": {
    "matching": 0,
-   "open": 322
+   "open": 318
   },
   "greenhouse:optiver": {
    "matching": 0,
@@ -452,7 +451,7 @@
   },
   "greenhouse:oscar": {
    "matching": 1,
-   "open": 161
+   "open": 160
   },
   "greenhouse:pagerduty": {
    "matching": 1,
@@ -468,11 +467,11 @@
   },
   "greenhouse:pinterest": {
    "matching": 1,
-   "open": 130
+   "open": 134
   },
   "greenhouse:point72": {
    "matching": 4,
-   "open": 197
+   "open": 202
   },
   "greenhouse:poshmark": {
    "matching": 0,
@@ -500,7 +499,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 315
+   "open": 308
   },
   "greenhouse:scaleai": {
    "matching": 3,
@@ -540,7 +539,7 @@
   },
   "greenhouse:toast": {
    "matching": 0,
-   "open": 306
+   "open": 307
   },
   "greenhouse:togetherai": {
    "matching": 2,
@@ -594,13 +593,17 @@
    "matching": 0,
    "open": 4
   },
+  "lever:gopuff": {
+   "matching": 0,
+   "open": 759
+  },
   "lever:jumpcloud": {
    "matching": 0,
    "open": 29
   },
   "lever:lyrahealth": {
    "matching": 0,
-   "open": 422
+   "open": 423
   },
   "lever:matchgroup": {
    "matching": 0,
@@ -640,9 +643,9 @@
   }
  },
  "summary": {
-  "candidates": 284,
+  "candidates": 285,
   "kept": 160,
-  "sources_failed": 8,
-  "sources_ok": 157
+  "sources_failed": 7,
+  "sources_ok": 158
  }
 }
