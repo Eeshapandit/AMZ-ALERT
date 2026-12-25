@@ -6,6 +6,7 @@
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:xai": "HTTPError: HTTP Error 404: Not Found",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
+  "lever:lyrahealth": "HTTPError: HTTP Error 500: Internal Server Error",
   "lever:mistral": "HTTPError: HTTP Error 404: Not Found"
  },
  "ok": {
@@ -601,10 +602,6 @@
    "matching": 0,
    "open": 29
   },
-  "lever:lyrahealth": {
-   "matching": 0,
-   "open": 423
-  },
   "lever:matchgroup": {
    "matching": 0,
    "open": 65
@@ -645,7 +642,7 @@
  "summary": {
   "candidates": 285,
   "kept": 160,
-  "sources_failed": 7,
-  "sources_ok": 158
+  "sources_failed": 8,
+  "sources_ok": 157
  }
 }
