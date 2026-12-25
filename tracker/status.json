@@ -491,7 +491,7 @@
   },
   "greenhouse:roblox": {
    "matching": 2,
-   "open": 255
+   "open": 254
   },
   "greenhouse:route": {
    "matching": 1,
@@ -499,7 +499,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 313
+   "open": 312
   },
   "greenhouse:scaleai": {
    "matching": 3,
@@ -567,7 +567,7 @@
   },
   "greenhouse:waymo": {
    "matching": 1,
-   "open": 304
+   "open": 303
   },
   "greenhouse:weee": {
    "matching": 0,
