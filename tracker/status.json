@@ -10,7 +10,7 @@
  },
  "ok": {
   "amazon:amazon": {
-   "matching": 74,
+   "matching": 72,
    "open": 222
   },
   "ashby:abridge": {
@@ -59,7 +59,7 @@
   },
   "ashby:elevenlabs": {
    "matching": 1,
-   "open": 68
+   "open": 66
   },
   "ashby:harvey": {
    "matching": 2,
@@ -431,7 +431,7 @@
   },
   "greenhouse:newrelic": {
    "matching": 0,
-   "open": 35
+   "open": 34
   },
   "greenhouse:nextdoor": {
    "matching": 0,
@@ -643,7 +643,7 @@
   }
  },
  "summary": {
-  "candidates": 284,
+  "candidates": 282,
   "kept": 160,
   "sources_failed": 7,
   "sources_ok": 158
