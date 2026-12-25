@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-24T20:38:43+00:00",
+ "updated": "2026-12-25T20:29:10+00:00",
  "jobs": [
+  {
+   "id": "10636417",
+   "title": "Installation Technician",
+   "location": "Lancaster, Texas, USA",
+   "team": "aws",
+   "posted_date": "December 25, 2026",
+   "years": 1,
+   "link": "https://www.amazon.jobs/en/jobs/10636417/installation-technician",
+   "query": "data",
+   "first_seen": "2026-12-25T20:29:10+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10636416",
+   "title": "Installation Technician",
+   "location": "Lancaster, Texas, USA",
+   "team": "aws",
+   "posted_date": "December 25, 2026",
+   "years": 1,
+   "link": "https://www.amazon.jobs/en/jobs/10636416/installation-technician",
+   "query": "data",
+   "first_seen": "2026-12-25T20:29:10+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10636415",
+   "title": "Installation Technician",
+   "location": "Lancaster, Texas, USA",
+   "team": "aws",
+   "posted_date": "December 25, 2026",
+   "years": 1,
+   "link": "https://www.amazon.jobs/en/jobs/10636415/installation-technician",
+   "query": "data",
+   "first_seen": "2026-12-25T20:29:10+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10636414",
+   "title": "Installation Technician",
+   "location": "Lancaster, Texas, USA",
+   "team": "aws",
+   "posted_date": "December 25, 2026",
+   "years": 1,
+   "link": "https://www.amazon.jobs/en/jobs/10636414/installation-technician",
+   "query": "data",
+   "first_seen": "2026-12-25T20:29:10+00:00",
+   "seeded": false
+  },
   {
    "id": "10637407",
    "title": "Infra Delivery Install Technician, Infrastructure Delivery",
@@ -11949,54 +11997,6 @@
    "posted_date": "December  8, 2026",
    "years": 2,
    "link": "https://www.amazon.jobs/en/jobs/10623763/electrical-and-control-design-engineer-onemhs-electrical-and-control-engineering-arch-and-design",
-   "query": "data",
-   "first_seen": "2026-12-08T22:09:33+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10623689",
-   "title": "Engineering Operations Technician, ADC Infraops AG",
-   "location": "Fairfax, Virginia, USA",
-   "team": "aws",
-   "posted_date": "December  8, 2026",
-   "years": 1,
-   "link": "https://www.amazon.jobs/en/jobs/10623689/engineering-operations-technician-adc-infraops-ag",
-   "query": "data",
-   "first_seen": "2026-12-08T22:09:33+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10623368",
-   "title": "Data Center Operations Site Manager, ADC InfraOps DCO",
-   "location": "New Albany, Ohio, USA",
-   "team": "aws",
-   "posted_date": "December  8, 2026",
-   "years": 2,
-   "link": "https://www.amazon.jobs/en/jobs/10623368/data-center-operations-site-manager-adc-infraops-dco",
-   "query": "data",
-   "first_seen": "2026-12-08T22:09:33+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10623214",
-   "title": "Program Manager III - AMZ24260.2",
-   "location": "Carrollton, Texas, USA",
-   "team": "no-business-category",
-   "posted_date": "December  8, 2026",
-   "years": null,
-   "link": "https://www.amazon.jobs/en/jobs/10623214/program-manager-iii-amz24260-2",
-   "query": "data",
-   "first_seen": "2026-12-08T22:09:33+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10623426",
-   "title": "Systems Analyst II - AMZ9674241",
-   "location": "Austin, Texas, USA",
-   "team": "no-business-category",
-   "posted_date": "December  8, 2026",
-   "years": null,
-   "link": "https://www.amazon.jobs/en/jobs/10623426/systems-analyst-ii-amz9674241",
    "query": "data",
    "first_seen": "2026-12-08T22:09:33+00:00",
    "seeded": false
