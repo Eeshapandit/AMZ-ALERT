@@ -331,7 +331,7 @@
   },
   "greenhouse:flexport": {
    "matching": 0,
-   "open": 231
+   "open": 232
   },
   "greenhouse:gitlab": {
    "matching": 0,
@@ -499,7 +499,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 312
+   "open": 311
   },
   "greenhouse:scaleai": {
    "matching": 3,
