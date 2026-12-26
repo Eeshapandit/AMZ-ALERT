@@ -171,7 +171,7 @@
   },
   "ashby:supabase": {
    "matching": 1,
-   "open": 78
+   "open": 77
   },
   "ashby:tennr": {
    "matching": 6,
@@ -219,7 +219,7 @@
   },
   "greenhouse:anthropic": {
    "matching": 6,
-   "open": 736
+   "open": 737
   },
   "greenhouse:applovin": {
    "matching": 0,
@@ -499,7 +499,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 311
+   "open": 313
   },
   "greenhouse:scaleai": {
    "matching": 3,
@@ -539,7 +539,7 @@
   },
   "greenhouse:toast": {
    "matching": 0,
-   "open": 307
+   "open": 306
   },
   "greenhouse:togetherai": {
    "matching": 2,
@@ -599,7 +599,7 @@
   },
   "lever:jumpcloud": {
    "matching": 0,
-   "open": 29
+   "open": 28
   },
   "lever:lyrahealth": {
    "matching": 0,
