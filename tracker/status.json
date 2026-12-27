@@ -211,7 +211,7 @@
   },
   "greenhouse:aloyoga": {
    "matching": 4,
-   "open": 412
+   "open": 411
   },
   "greenhouse:andurilindustries": {
    "matching": 9,
@@ -263,7 +263,7 @@
   },
   "greenhouse:cloudflare": {
    "matching": 4,
-   "open": 542
+   "open": 541
   },
   "greenhouse:cockroachlabs": {
    "matching": 0,
@@ -275,7 +275,7 @@
   },
   "greenhouse:databricks": {
    "matching": 9,
-   "open": 719
+   "open": 717
   },
   "greenhouse:datadog": {
    "matching": 3,
@@ -311,7 +311,7 @@
   },
   "greenhouse:everlane": {
    "matching": 0,
-   "open": 26
+   "open": 25
   },
   "greenhouse:faire": {
    "matching": 0,
@@ -499,11 +499,11 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 313
+   "open": 312
   },
   "greenhouse:scaleai": {
    "matching": 3,
-   "open": 145
+   "open": 150
   },
   "greenhouse:seatgeek": {
    "matching": 2,
