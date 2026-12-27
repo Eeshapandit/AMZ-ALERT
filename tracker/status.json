@@ -75,7 +75,7 @@
   },
   "ashby:langchain": {
    "matching": 0,
-   "open": 99
+   "open": 100
   },
   "ashby:lightdash": {
    "matching": 0,
@@ -111,7 +111,7 @@
   },
   "ashby:openai": {
    "matching": 27,
-   "open": 878
+   "open": 877
   },
   "ashby:perplexity": {
    "matching": 0,
@@ -263,7 +263,7 @@
   },
   "greenhouse:cloudflare": {
    "matching": 4,
-   "open": 541
+   "open": 540
   },
   "greenhouse:cockroachlabs": {
    "matching": 0,
@@ -307,7 +307,7 @@
   },
   "greenhouse:elastic": {
    "matching": 0,
-   "open": 316
+   "open": 315
   },
   "greenhouse:everlane": {
    "matching": 0,
@@ -363,7 +363,7 @@
   },
   "greenhouse:hellofresh": {
    "matching": 0,
-   "open": 331
+   "open": 332
   },
   "greenhouse:imc": {
    "matching": 0,
@@ -399,7 +399,7 @@
   },
   "greenhouse:lyft": {
    "matching": 0,
-   "open": 154
+   "open": 153
   },
   "greenhouse:mercari": {
    "matching": 0,
