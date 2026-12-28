@@ -59,11 +59,11 @@
   },
   "ashby:elevenlabs": {
    "matching": 1,
-   "open": 64
+   "open": 63
   },
   "ashby:harvey": {
    "matching": 2,
-   "open": 329
+   "open": 328
   },
   "ashby:hex": {
    "matching": 0,
@@ -199,7 +199,7 @@
   },
   "greenhouse:affirm": {
    "matching": 0,
-   "open": 202
+   "open": 200
   },
   "greenhouse:airbnb": {
    "matching": 1,
@@ -219,7 +219,7 @@
   },
   "greenhouse:anthropic": {
    "matching": 6,
-   "open": 738
+   "open": 737
   },
   "greenhouse:applovin": {
    "matching": 0,
@@ -275,11 +275,11 @@
   },
   "greenhouse:databricks": {
    "matching": 9,
-   "open": 716
+   "open": 715
   },
   "greenhouse:datadog": {
    "matching": 3,
-   "open": 375
+   "open": 374
   },
   "greenhouse:discord": {
    "matching": 2,
@@ -331,11 +331,11 @@
   },
   "greenhouse:flexport": {
    "matching": 0,
-   "open": 232
+   "open": 233
   },
   "greenhouse:gitlab": {
    "matching": 0,
-   "open": 246
+   "open": 245
   },
   "greenhouse:gleanwork": {
    "matching": 9,
@@ -375,7 +375,7 @@
   },
   "greenhouse:intercom": {
    "matching": 9,
-   "open": 169
+   "open": 170
   },
   "greenhouse:janestreet": {
    "matching": 2,
@@ -399,7 +399,7 @@
   },
   "greenhouse:lyft": {
    "matching": 0,
-   "open": 153
+   "open": 152
   },
   "greenhouse:mercari": {
    "matching": 0,
@@ -419,7 +419,7 @@
   },
   "greenhouse:mongodb": {
    "matching": 1,
-   "open": 441
+   "open": 440
   },
   "greenhouse:monzo": {
    "matching": 0,
@@ -431,7 +431,7 @@
   },
   "greenhouse:newrelic": {
    "matching": 0,
-   "open": 33
+   "open": 34
   },
   "greenhouse:nextdoor": {
    "matching": 0,
@@ -499,11 +499,11 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 319
+   "open": 321
   },
   "greenhouse:scaleai": {
    "matching": 3,
-   "open": 150
+   "open": 151
   },
   "greenhouse:seatgeek": {
    "matching": 2,
@@ -527,7 +527,7 @@
   },
   "greenhouse:stripe": {
    "matching": 3,
-   "open": 722
+   "open": 721
   },
   "greenhouse:sweetgreen": {
    "matching": 0,
@@ -539,7 +539,7 @@
   },
   "greenhouse:toast": {
    "matching": 0,
-   "open": 306
+   "open": 305
   },
   "greenhouse:togetherai": {
    "matching": 2,
@@ -587,7 +587,7 @@
   },
   "greenhouse:zscaler": {
    "matching": 0,
-   "open": 319
+   "open": 315
   },
   "lever:binance": {
    "matching": 0,
@@ -603,7 +603,7 @@
   },
   "lever:lyrahealth": {
    "matching": 0,
-   "open": 421
+   "open": 422
   },
   "lever:matchgroup": {
    "matching": 0,
