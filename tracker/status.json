@@ -59,7 +59,7 @@
   },
   "ashby:elevenlabs": {
    "matching": 1,
-   "open": 66
+   "open": 64
   },
   "ashby:harvey": {
    "matching": 2,
@@ -363,7 +363,7 @@
   },
   "greenhouse:hellofresh": {
    "matching": 0,
-   "open": 332
+   "open": 331
   },
   "greenhouse:imc": {
    "matching": 0,
@@ -443,7 +443,7 @@
   },
   "greenhouse:okta": {
    "matching": 0,
-   "open": 313
+   "open": 312
   },
   "greenhouse:optiver": {
    "matching": 0,
@@ -499,7 +499,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 321
+   "open": 319
   },
   "greenhouse:scaleai": {
    "matching": 3,
@@ -539,7 +539,7 @@
   },
   "greenhouse:toast": {
    "matching": 0,
-   "open": 307
+   "open": 306
   },
   "greenhouse:togetherai": {
    "matching": 2,
@@ -567,7 +567,7 @@
   },
   "greenhouse:waymo": {
    "matching": 1,
-   "open": 303
+   "open": 302
   },
   "greenhouse:weee": {
    "matching": 0,
@@ -603,7 +603,7 @@
   },
   "lever:lyrahealth": {
    "matching": 0,
-   "open": 423
+   "open": 421
   },
   "lever:matchgroup": {
    "matching": 0,
