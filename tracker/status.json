@@ -3,6 +3,7 @@
   "ashby:cursor": "HTTPError: HTTP Error 404: Not Found",
   "ashby:deel": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:abnormalsecurity": "HTTPError: HTTP Error 404: Not Found",
+  "greenhouse:andurilindustries": "TimeoutError: The read operation timed out",
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:xai": "HTTPError: HTTP Error 404: Not Found",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
@@ -212,10 +213,6 @@
   "greenhouse:aloyoga": {
    "matching": 4,
    "open": 415
-  },
-  "greenhouse:andurilindustries": {
-   "matching": 9,
-   "open": 2648
   },
   "greenhouse:anthropic": {
    "matching": 6,
@@ -643,9 +640,9 @@
   }
  },
  "summary": {
-  "candidates": 280,
+  "candidates": 271,
   "kept": 160,
-  "sources_failed": 7,
-  "sources_ok": 158
+  "sources_failed": 8,
+  "sources_ok": 157
  }
 }
