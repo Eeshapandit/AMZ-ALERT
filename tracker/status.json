@@ -6,7 +6,8 @@
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:xai": "HTTPError: HTTP Error 404: Not Found",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
-  "lever:mistral": "HTTPError: HTTP Error 404: Not Found"
+  "lever:mistral": "HTTPError: HTTP Error 404: Not Found",
+  "lever:veeva": "TimeoutError: The read operation timed out"
  },
  "ok": {
   "amazon:amazon": {
@@ -211,7 +212,7 @@
   },
   "greenhouse:aloyoga": {
    "matching": 4,
-   "open": 419
+   "open": 422
   },
   "greenhouse:andurilindustries": {
    "matching": 9,
@@ -223,7 +224,7 @@
   },
   "greenhouse:applovin": {
    "matching": 0,
-   "open": 34
+   "open": 33
   },
   "greenhouse:asana": {
    "matching": 0,
@@ -275,11 +276,11 @@
   },
   "greenhouse:databricks": {
    "matching": 8,
-   "open": 700
+   "open": 695
   },
   "greenhouse:datadog": {
    "matching": 3,
-   "open": 374
+   "open": 375
   },
   "greenhouse:discord": {
    "matching": 2,
@@ -339,7 +340,7 @@
   },
   "greenhouse:gleanwork": {
    "matching": 9,
-   "open": 111
+   "open": 112
   },
   "greenhouse:glossier": {
    "matching": 0,
@@ -363,11 +364,11 @@
   },
   "greenhouse:hellofresh": {
    "matching": 0,
-   "open": 329
+   "open": 330
   },
   "greenhouse:imc": {
    "matching": 0,
-   "open": 140
+   "open": 141
   },
   "greenhouse:instacart": {
    "matching": 0,
@@ -419,7 +420,7 @@
   },
   "greenhouse:mongodb": {
    "matching": 0,
-   "open": 436
+   "open": 433
   },
   "greenhouse:monzo": {
    "matching": 0,
@@ -499,7 +500,7 @@
   },
   "greenhouse:samsara": {
    "matching": 2,
-   "open": 318
+   "open": 317
   },
   "greenhouse:scaleai": {
    "matching": 3,
@@ -607,7 +608,7 @@
   },
   "lever:matchgroup": {
    "matching": 0,
-   "open": 62
+   "open": 64
   },
   "lever:nium": {
    "matching": 0,
@@ -629,10 +630,6 @@
    "matching": 0,
    "open": 0
   },
-  "lever:veeva": {
-   "matching": 2,
-   "open": 869
-  },
   "lever:whoop": {
    "matching": 0,
    "open": 0
@@ -643,9 +640,9 @@
   }
  },
  "summary": {
-  "candidates": 279,
+  "candidates": 277,
   "kept": 161,
-  "sources_failed": 7,
-  "sources_ok": 158
+  "sources_failed": 8,
+  "sources_ok": 157
  }
 }
