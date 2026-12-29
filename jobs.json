@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-28T22:45:40+00:00",
+ "updated": "2026-12-29T04:27:51+00:00",
  "jobs": [
+  {
+   "id": "10638302",
+   "title": "Data Engineer II, Prime Air",
+   "location": "Seattle, Washington, USA",
+   "team": "retail",
+   "posted_date": "December 29, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10638302/data-engineer-ii-prime-air",
+   "query": "data engineer",
+   "first_seen": "2026-12-29T04:27:51+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10571446",
+   "title": "Machine Learning Engineer, Foundational AI (FAI)",
+   "location": "Sunnyvale, California, USA",
+   "team": "amazon-artificial-general-intelligence",
+   "posted_date": "October  7, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10571446/machine-learning-engineer-foundational-ai-fai",
+   "query": "AI engineer",
+   "first_seen": "2026-12-29T04:27:51+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10569950",
+   "title": "Software Engineer-AI/ML, Inference Team - AWS Neuron",
+   "location": "Seattle, Washington, USA",
+   "team": "annapurna",
+   "posted_date": "October  6, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10569950/software-engineer-ai-ml-inference-team-aws-neuron",
+   "query": "AI engineer",
+   "first_seen": "2026-12-29T04:27:51+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10557990",
+   "title": "Software Development Engineer, Ads AI Core Infra",
+   "location": "Seattle, Washington, USA",
+   "team": "advertising",
+   "posted_date": "September 23, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10557990/software-development-engineer-ads-ai-core-infra",
+   "query": "AI engineer",
+   "first_seen": "2026-12-29T04:27:51+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10570613",
+   "title": "Software Engineer- AI/ML, Amazon Neuron Training",
+   "location": "Cupertino, California, USA",
+   "team": "annapurna",
+   "posted_date": "October  6, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10570613/software-engineer-ai-ml-amazon-neuron-training",
+   "query": "AI engineer",
+   "first_seen": "2026-12-29T04:27:51+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10562245",
+   "title": "Software Development Engineer, Gen AI, Connect",
+   "location": "Seattle, Washington, USA",
+   "team": "aws",
+   "posted_date": "September 28, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10562245/software-development-engineer-gen-ai-connect",
+   "query": "AI engineer",
+   "first_seen": "2026-12-29T04:27:51+00:00",
+   "seeded": false
+  },
   {
    "id": "10638194",
    "title": "Infra Delivery Install Technician, Infrastructure Delivery",
@@ -11926,78 +11998,6 @@
    "years": null,
    "link": "https://www.amazon.jobs/en/jobs/10607374/cleared-data-center-electrical-field-engineer-field-engineering",
    "query": "data engineer",
-   "first_seen": "2026-12-09T06:47:06+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10623962",
-   "title": "Technical CSM III - AMZ10587287",
-   "location": "Mountain View, California, USA",
-   "team": "no-business-category",
-   "posted_date": "December  8, 2026",
-   "years": null,
-   "link": "https://www.amazon.jobs/en/jobs/10623962/technical-csm-iii-amz10587287",
-   "query": "analytics",
-   "first_seen": "2026-12-09T06:47:06+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10623830",
-   "title": "Executive Assistant",
-   "location": "North Reading, Massachusetts, USA",
-   "team": "public-relations-and-public-policy",
-   "posted_date": "December  8, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10623830/executive-assistant",
-   "query": "machine learning",
-   "first_seen": "2026-12-09T06:47:06+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10587403",
-   "title": "Software Development Engineer, Agentic AI, Velocity Labs",
-   "location": "Seattle, Washington, USA",
-   "team": "aws",
-   "posted_date": "October 23, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10587403/software-development-engineer-agentic-ai-velocity-labs",
-   "query": "AI engineer",
-   "first_seen": "2026-12-09T06:47:06+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10584195",
-   "title": "AI Security Engineer, AI Security",
-   "location": "Austin, Texas, USA",
-   "team": "amazon-security",
-   "posted_date": "October 20, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10584195/ai-security-engineer-ai-security",
-   "query": "AI engineer",
-   "first_seen": "2026-12-09T06:47:06+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10577933",
-   "title": "Software Engineer II - AI/ML, Neuron Inference, Inference",
-   "location": "Cupertino, California, USA",
-   "team": "annapurna",
-   "posted_date": "October 13, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10577933/software-engineer-ii-ai-ml-neuron-inference-inference",
-   "query": "AI engineer",
-   "first_seen": "2026-12-09T06:47:06+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10574795",
-   "title": "Software Development Engineer, AWS Transform Migrations ",
-   "location": "Boston, Massachusetts, USA",
-   "team": "aws",
-   "posted_date": "October  9, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10574795/software-development-engineer-aws-transform-migrations",
-   "query": "AI engineer",
    "first_seen": "2026-12-09T06:47:06+00:00",
    "seeded": false
   }
