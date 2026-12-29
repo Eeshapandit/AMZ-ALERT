@@ -1,6 +1,34 @@
 {
 "jobs": [
 {
+"id": "gh:intercom:8518028",
+"company": "Fin",
+"title": "Principal Forward Deployed Engineer",
+"role": "FDE",
+"location": "San Francisco, California",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://job-boards.greenhouse.io/intercom/jobs/8518028",
+"posted": "2026-12-29T14:43:16-05:00",
+"first_seen": "2026-12-29T23:09:51+00:00",
+"seeded": false,
+"sector": ""
+},
+{
+"id": "gh:intercom:8518042",
+"company": "Fin",
+"title": "Principal Forward Deployed Engineer",
+"role": "FDE",
+"location": "New York, New York",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://job-boards.greenhouse.io/intercom/jobs/8518042",
+"posted": "2026-12-29T14:42:41-05:00",
+"first_seen": "2026-12-29T23:09:51+00:00",
+"seeded": false,
+"sector": ""
+},
+{
 "id": "gh:peloton:8499278",
 "company": "Peloton",
 "title": "Staff Forward Deployed Operator",
@@ -2283,5 +2311,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-29T17:53:58+00:00"
+"updated": "2026-12-29T23:09:51+00:00"
 }
