@@ -7,6 +7,7 @@
   "greenhouse:xai": "HTTPError: HTTP Error 404: Not Found",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
   "lever:mistral": "HTTPError: HTTP Error 404: Not Found",
+  "lever:outreach": "HTTPError: HTTP Error 502: Bad Gateway",
   "lever:veeva": "TimeoutError: The read operation timed out"
  },
  "ok": {
@@ -614,10 +615,6 @@
    "matching": 0,
    "open": 41
   },
-  "lever:outreach": {
-   "matching": 2,
-   "open": 14
-  },
   "lever:palantir": {
    "matching": 19,
    "open": 315
@@ -640,9 +637,9 @@
   }
  },
  "summary": {
-  "candidates": 277,
+  "candidates": 275,
   "kept": 161,
-  "sources_failed": 8,
-  "sources_ok": 157
+  "sources_failed": 9,
+  "sources_ok": 156
  }
 }
