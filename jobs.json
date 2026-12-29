@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-29T04:27:51+00:00",
+ "updated": "2026-12-29T12:59:00+00:00",
  "jobs": [
+  {
+   "id": "10638334",
+   "title": "Data Engineer I, Workplace Health and Safety (WHS)",
+   "location": "Bellevue, Washington, USA",
+   "team": "fulfillment-and-operations",
+   "posted_date": "December 29, 2026",
+   "years": 1,
+   "link": "https://www.amazon.jobs/en/jobs/10638334/data-engineer-i-workplace-health-and-safety-whs",
+   "query": "data scientist",
+   "first_seen": "2026-12-29T12:59:00+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10587403",
+   "title": "Software Development Engineer, Agentic AI, Velocity Labs",
+   "location": "Seattle, Washington, USA",
+   "team": "aws",
+   "posted_date": "October 23, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10587403/software-development-engineer-agentic-ai-velocity-labs",
+   "query": "AI engineer",
+   "first_seen": "2026-12-29T12:59:00+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10577933",
+   "title": "Software Engineer II - AI/ML, Neuron Inference, Inference",
+   "location": "Cupertino, California, USA",
+   "team": "annapurna",
+   "posted_date": "October 13, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10577933/software-engineer-ii-ai-ml-neuron-inference-inference",
+   "query": "AI engineer",
+   "first_seen": "2026-12-29T12:59:00+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10574795",
+   "title": "Software Development Engineer, AWS Transform Migrations ",
+   "location": "Boston, Massachusetts, USA",
+   "team": "aws",
+   "posted_date": "October  9, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10574795/software-development-engineer-aws-transform-migrations",
+   "query": "AI engineer",
+   "first_seen": "2026-12-29T12:59:00+00:00",
+   "seeded": false
+  },
   {
    "id": "10638302",
    "title": "Data Engineer II, Prime Air",
@@ -11950,54 +11998,6 @@
    "years": 3,
    "link": "https://www.amazon.jobs/en/jobs/10624036/data-center-chief-engineer",
    "query": "data",
-   "first_seen": "2026-12-09T06:47:06+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10623976",
-   "title": "Software Development Engineer, Brand Measurement",
-   "location": "New York, New York, USA",
-   "team": "advertising",
-   "posted_date": "December  8, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10623976/software-development-engineer-brand-measurement",
-   "query": "data",
-   "first_seen": "2026-12-09T06:47:06+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10623973",
-   "title": "System Development Engineer, STRADA",
-   "location": "Minneapolis, Minnesota, USA",
-   "team": "aws",
-   "posted_date": "December  9, 2026",
-   "years": null,
-   "link": "https://www.amazon.jobs/en/jobs/10623973/system-development-engineer-strada",
-   "query": "data",
-   "first_seen": "2026-12-09T06:47:06+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10623722",
-   "title": "Logistics Specialist, Logistics Specialist",
-   "location": "Canton, Mississippi, USA",
-   "team": "aws",
-   "posted_date": "December  8, 2026",
-   "years": 1,
-   "link": "https://www.amazon.jobs/en/jobs/10623722/logistics-specialist-logistics-specialist",
-   "query": "data",
-   "first_seen": "2026-12-09T06:47:06+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10607374",
-   "title": "Cleared Data Center Electrical Field Engineer, Field Engineering",
-   "location": "Plain City, Ohio, USA",
-   "team": "aws",
-   "posted_date": "November 17, 2026",
-   "years": null,
-   "link": "https://www.amazon.jobs/en/jobs/10607374/cleared-data-center-electrical-field-engineer-field-engineering",
-   "query": "data engineer",
    "first_seen": "2026-12-09T06:47:06+00:00",
    "seeded": false
   }
