@@ -1,6 +1,20 @@
 {
 "jobs": [
 {
+"id": "amz:10639348",
+"company": "Amazon",
+"title": "Data Engineer II, LEO GIS Geospatial Team",
+"role": "Data Engineer",
+"location": "Bellevue, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10639348/data-engineer-ii-leo-gis-geospatial-team",
+"posted": "December 30, 2026",
+"first_seen": "2026-12-30T18:30:47+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
 "id": "gh:stitchfix:8521715",
 "company": "Stitch Fix",
 "title": "Principal Full-Stack Data Scientist  - Foundational Models  ",
@@ -52,20 +66,6 @@
 "years": null,
 "link": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499278",
 "posted": "2026-12-29T11:42:20-05:00",
-"first_seen": "2026-12-29T17:53:58+00:00",
-"seeded": false,
-"sector": ""
-},
-{
-"id": "gh:doordashusa:8168866",
-"company": "DoorDash USA",
-"title": "Senior Security Data Engineer",
-"role": "Data Engineer",
-"location": "United States - Remote",
-"mode": "Remote",
-"years": null,
-"link": "https://job-boards.greenhouse.io/doordashusa/jobs/8168866",
-"posted": "2026-09-01T08:37:29-04:00",
 "first_seen": "2026-12-29T17:53:58+00:00",
 "seeded": false,
 "sector": ""
@@ -401,20 +401,6 @@
 "mode": "Onsite/Hybrid",
 "years": 3,
 "link": "https://www.amazon.jobs/en/jobs/10630313/data-engineer-ii-aws-product-bi",
-"posted": "December 15, 2026",
-"first_seen": "2026-12-16T03:08:38+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
-"id": "amz:10630065",
-"company": "Amazon",
-"title": "Software Development Engineer II, Data Nexus",
-"role": "Data / AI",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10630065/software-development-engineer-ii-data-nexus",
 "posted": "December 15, 2026",
 "first_seen": "2026-12-16T03:08:38+00:00",
 "seeded": false,
@@ -2311,5 +2297,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-30T03:32:13+00:00"
+"updated": "2026-12-30T18:30:47+00:00"
 }
