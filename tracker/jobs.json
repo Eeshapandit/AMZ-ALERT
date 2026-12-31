@@ -1,6 +1,20 @@
 {
 "jobs": [
 {
+"id": "amz:10638243",
+"company": "Amazon",
+"title": "Data Engineer, AWS Product BI",
+"role": "Data Engineer",
+"location": "Seattle, Washington, USA",
+"mode": "Onsite/Hybrid",
+"years": 3,
+"link": "https://www.amazon.jobs/en/jobs/10638243/data-engineer-aws-product-bi",
+"posted": "December 31, 2026",
+"first_seen": "2026-12-31T05:59:37+00:00",
+"seeded": false,
+"sector": "retail"
+},
+{
 "id": "amz:10639348",
 "company": "Amazon",
 "title": "Data Engineer II, LEO GIS Geospatial Team",
@@ -811,20 +825,6 @@
 "first_seen": "2026-11-26T23:56:50+00:00",
 "seeded": false,
 "sector": ""
-},
-{
-"id": "amz:10614931",
-"company": "Amazon",
-"title": "Business Analyst III - AMZ10564071",
-"role": "Analyst",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": 1,
-"link": "https://www.amazon.jobs/en/jobs/10614931/business-analyst-iii-amz10564071",
-"posted": "November 25, 2026",
-"first_seen": "2026-11-26T05:11:50+00:00",
-"seeded": false,
-"sector": "retail"
 },
 {
 "id": "gh:discord:8942144002",
@@ -2297,5 +2297,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-30T18:30:47+00:00"
+"updated": "2026-12-31T05:59:37+00:00"
 }
