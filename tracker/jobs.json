@@ -799,20 +799,6 @@
 "sector": "retail"
 },
 {
-"id": "amz:10617282",
-"company": "Amazon",
-"title": "System Development Engineer, Data Center Availability Team",
-"role": "Data / AI",
-"location": "Seattle, Washington, USA",
-"mode": "Onsite/Hybrid",
-"years": null,
-"link": "https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team",
-"posted": "November 30, 2026",
-"first_seen": "2026-12-01T02:23:51+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "gh:intercom:8419409",
 "company": "Fin",
 "title": "Senior Director, Forward Deployed Engineering",
@@ -2297,5 +2283,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-31T05:59:37+00:00"
+"updated": "2026-12-31T20:58:08+00:00"
 }
