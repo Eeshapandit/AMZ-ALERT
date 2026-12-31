@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-31T03:04:39+00:00",
+ "updated": "2026-12-31T18:16:36+00:00",
  "jobs": [
+  {
+   "id": "10639246",
+   "title": "Data Center Facility Operations Manager",
+   "location": "Mineral, Virginia, USA",
+   "team": "aws",
+   "posted_date": "December 31, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10639246/data-center-facility-operations-manager",
+   "query": "data",
+   "first_seen": "2026-12-31T18:16:36+00:00",
+   "seeded": false
+  },
   {
    "id": "10639720",
    "title": "Applied Scientist II\u2014 Robotics & Autonomous Lab, WW Sustainability",
@@ -11985,18 +11997,6 @@
    "posted_date": "December 10, 2026",
    "years": 2,
    "link": "https://www.amazon.jobs/en/jobs/10620056/applied-scientist-center-for-quantum-computing-cqc",
-   "query": "applied scientist",
-   "first_seen": "2026-12-10T10:16:38+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10608172",
-   "title": "Applied Scientist , Amazon Customer Service ",
-   "location": "Santa Clara, California, USA",
-   "team": "customer-service",
-   "posted_date": "November 18, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10608172/applied-scientist-amazon-customer-service",
    "query": "applied scientist",
    "first_seen": "2026-12-10T10:16:38+00:00",
    "seeded": false
