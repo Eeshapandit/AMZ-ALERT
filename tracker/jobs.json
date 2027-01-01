@@ -743,20 +743,6 @@
 "sector": ""
 },
 {
-"id": "amz:10618245",
-"company": "Amazon",
-"title": "Data Engineer III - AMZ10479815",
-"role": "Data Engineer",
-"location": "Santa Clara, California, USA",
-"mode": "Onsite/Hybrid",
-"years": 3,
-"link": "https://www.amazon.jobs/en/jobs/10618245/data-engineer-iii-amz10479815",
-"posted": "December  1, 2026",
-"first_seen": "2026-12-01T19:44:19+00:00",
-"seeded": false,
-"sector": "retail"
-},
-{
 "id": "amz:10617503",
 "company": "Amazon",
 "title": "Senior Financial Analyst, AWS WWSO Data & AI GTM Finance",
@@ -2283,5 +2269,5 @@
 "sector": ""
 }
 ],
-"updated": "2026-12-31T20:58:08+00:00"
+"updated": "2027-01-01T22:50:35+00:00"
 }

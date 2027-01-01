@@ -10,7 +10,7 @@
  },
  "ok": {
   "amazon:amazon": {
-   "matching": 70,
+   "matching": 69,
    "open": 223
   },
   "ashby:abridge": {
@@ -215,7 +215,7 @@
   },
   "greenhouse:andurilindustries": {
    "matching": 9,
-   "open": 2638
+   "open": 2639
   },
   "greenhouse:anthropic": {
    "matching": 6,
@@ -323,7 +323,7 @@
   },
   "greenhouse:fivetran": {
    "matching": 0,
-   "open": 169
+   "open": 168
   },
   "greenhouse:flatironhealth": {
    "matching": 0,
@@ -431,7 +431,7 @@
   },
   "greenhouse:newrelic": {
    "matching": 0,
-   "open": 35
+   "open": 34
   },
   "greenhouse:nextdoor": {
    "matching": 0,
@@ -487,11 +487,11 @@
   },
   "greenhouse:robinhood": {
    "matching": 0,
-   "open": 199
+   "open": 201
   },
   "greenhouse:roblox": {
    "matching": 2,
-   "open": 251
+   "open": 247
   },
   "greenhouse:route": {
    "matching": 1,
@@ -499,7 +499,7 @@
   },
   "greenhouse:samsara": {
    "matching": 1,
-   "open": 306
+   "open": 309
   },
   "greenhouse:scaleai": {
    "matching": 3,
@@ -527,7 +527,7 @@
   },
   "greenhouse:stripe": {
    "matching": 3,
-   "open": 717
+   "open": 716
   },
   "greenhouse:sweetgreen": {
    "matching": 0,
@@ -643,8 +643,8 @@
   }
  },
  "summary": {
-  "candidates": 279,
-  "kept": 163,
+  "candidates": 278,
+  "kept": 162,
   "sources_failed": 7,
   "sources_ok": 158
  }
