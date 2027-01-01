@@ -215,7 +215,7 @@
   },
   "greenhouse:andurilindustries": {
    "matching": 9,
-   "open": 2637
+   "open": 2638
   },
   "greenhouse:anthropic": {
    "matching": 6,
@@ -242,8 +242,8 @@
    "open": 14
   },
   "greenhouse:block": {
-   "matching": 3,
-   "open": 173
+   "matching": 2,
+   "open": 172
   },
   "greenhouse:bombas": {
    "matching": 0,
@@ -339,7 +339,7 @@
   },
   "greenhouse:gleanwork": {
    "matching": 9,
-   "open": 112
+   "open": 111
   },
   "greenhouse:glossier": {
    "matching": 0,
@@ -467,7 +467,7 @@
   },
   "greenhouse:pinterest": {
    "matching": 1,
-   "open": 135
+   "open": 136
   },
   "greenhouse:point72": {
    "matching": 4,
@@ -499,7 +499,7 @@
   },
   "greenhouse:samsara": {
    "matching": 1,
-   "open": 304
+   "open": 306
   },
   "greenhouse:scaleai": {
    "matching": 3,
@@ -643,7 +643,7 @@
   }
  },
  "summary": {
-  "candidates": 280,
+  "candidates": 279,
   "kept": 163,
   "sources_failed": 7,
   "sources_ok": 158
