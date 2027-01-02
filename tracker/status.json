@@ -5,6 +5,7 @@
   "greenhouse:abnormalsecurity": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:xai": "HTTPError: HTTP Error 404: Not Found",
+  "lever:gopuff": "TimeoutError: The read operation timed out",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
   "lever:mistral": "HTTPError: HTTP Error 404: Not Found"
  },
@@ -211,7 +212,7 @@
   },
   "greenhouse:aloyoga": {
    "matching": 4,
-   "open": 432
+   "open": 431
   },
   "greenhouse:andurilindustries": {
    "matching": 9,
@@ -467,7 +468,7 @@
   },
   "greenhouse:pinterest": {
    "matching": 1,
-   "open": 136
+   "open": 135
   },
   "greenhouse:point72": {
    "matching": 4,
@@ -539,7 +540,7 @@
   },
   "greenhouse:toast": {
    "matching": 0,
-   "open": 283
+   "open": 282
   },
   "greenhouse:togetherai": {
    "matching": 2,
@@ -593,10 +594,6 @@
    "matching": 0,
    "open": 4
   },
-  "lever:gopuff": {
-   "matching": 0,
-   "open": 759
-  },
   "lever:jumpcloud": {
    "matching": 0,
    "open": 20
@@ -645,7 +642,7 @@
  "summary": {
   "candidates": 278,
   "kept": 162,
-  "sources_failed": 7,
-  "sources_ok": 158
+  "sources_failed": 8,
+  "sources_ok": 157
  }
 }
