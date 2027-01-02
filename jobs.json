@@ -1,6 +1,54 @@
 {
- "updated": "2027-01-01T20:38:06+00:00",
+ "updated": "2027-01-02T01:42:17+00:00",
  "jobs": [
+  {
+   "id": "10640535",
+   "title": "Program Manager, Leo Catalog Operations, Plans & Pricing",
+   "location": "Bellevue, Washington, USA",
+   "team": "alexa-and-amazon-devices",
+   "posted_date": "January  1, 2027",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10640535/program-manager-leo-catalog-operations-plans-pricing",
+   "query": "data",
+   "first_seen": "2027-01-02T01:42:17+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10626528",
+   "title": "Data Center Chief Engineer - Night",
+   "location": "Boardman, Oregon, USA",
+   "team": "aws",
+   "posted_date": "December 10, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10626528/data-center-chief-engineer-night",
+   "query": "data engineer",
+   "first_seen": "2027-01-02T01:42:17+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10552313",
+   "title": "Sr. Financial Analyst, AWS Data Center Construction Finance",
+   "location": "Seattle, Washington, USA",
+   "team": "finance",
+   "posted_date": "September 17, 2026",
+   "years": 3,
+   "link": "https://www.amazon.jobs/en/jobs/10552313/sr-financial-analyst-aws-data-center-construction-finance",
+   "query": "data analyst",
+   "first_seen": "2027-01-02T01:42:17+00:00",
+   "seeded": false
+  },
+  {
+   "id": "10545209",
+   "title": "Data Analyst, RSX",
+   "location": "Bellevue, Washington, USA",
+   "team": "transportation-and-logistics",
+   "posted_date": "September 16, 2026",
+   "years": 2,
+   "link": "https://www.amazon.jobs/en/jobs/10545209/data-analyst-rsx",
+   "query": "data analyst",
+   "first_seen": "2027-01-02T01:42:17+00:00",
+   "seeded": false
+  },
   {
    "id": "10640516",
    "title": "Infra Delivery Install Technician - Storm",
@@ -11949,54 +11997,6 @@
    "posted_date": "December 10, 2026",
    "years": 2,
    "link": "https://www.amazon.jobs/en/jobs/10625690/data-center-technician-night-role",
-   "query": "data",
-   "first_seen": "2026-12-11T03:39:04+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10625689",
-   "title": "Data Center Technician Night Role",
-   "location": "Coyanosa, Texas, USA",
-   "team": "aws",
-   "posted_date": "December 10, 2026",
-   "years": 2,
-   "link": "https://www.amazon.jobs/en/jobs/10625689/data-center-technician-night-role",
-   "query": "data",
-   "first_seen": "2026-12-11T03:39:04+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10625047",
-   "title": "Program Manager, Personalization",
-   "location": "Seattle, Washington, USA",
-   "team": "consumer_engagement",
-   "posted_date": "December  9, 2026",
-   "years": 3,
-   "link": "https://www.amazon.jobs/en/jobs/10625047/program-manager-personalization",
-   "query": "data",
-   "first_seen": "2026-12-11T03:39:04+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10625864",
-   "title": "Engineering Operations Technician",
-   "location": "New Carlisle, Indiana, USA",
-   "team": "aws",
-   "posted_date": "December 10, 2026",
-   "years": 2,
-   "link": "https://www.amazon.jobs/en/jobs/10625864/engineering-operations-technician",
-   "query": "data",
-   "first_seen": "2026-12-11T03:39:04+00:00",
-   "seeded": false
-  },
-  {
-   "id": "10626341",
-   "title": "Data Center Technician, ADC InfraOps DCO Tech",
-   "location": "Hilliard, Ohio, USA",
-   "team": "aws",
-   "posted_date": "December 10, 2026",
-   "years": 1,
-   "link": "https://www.amazon.jobs/en/jobs/10626341/data-center-technician-adc-infraops-dco-tech",
    "query": "data",
    "first_seen": "2026-12-11T03:39:04+00:00",
    "seeded": false
