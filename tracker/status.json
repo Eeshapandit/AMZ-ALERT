@@ -5,7 +5,6 @@
   "greenhouse:abnormalsecurity": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:quip": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:xai": "HTTPError: HTTP Error 404: Not Found",
-  "lever:gopuff": "TimeoutError: The read operation timed out",
   "lever:kraken": "HTTPError: HTTP Error 404: Not Found",
   "lever:mistral": "HTTPError: HTTP Error 404: Not Found"
  },
@@ -594,6 +593,10 @@
    "matching": 0,
    "open": 4
   },
+  "lever:gopuff": {
+   "matching": 0,
+   "open": 759
+  },
   "lever:jumpcloud": {
    "matching": 0,
    "open": 20
@@ -642,7 +645,7 @@
  "summary": {
   "candidates": 278,
   "kept": 162,
-  "sources_failed": 8,
-  "sources_ok": 157
+  "sources_failed": 7,
+  "sources_ok": 158
  }
 }
